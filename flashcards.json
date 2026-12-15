@@ -1,0 +1,2502 @@
+[
+ {
+  "domain": "lv_globalverstehen",
+  "front": "Wie geht man beim globalen Lesen eines Textes vor?",
+  "back": "Man liest Überschrift, Einleitung, Zwischentitel und Schluss, um das Thema und die Hauptaussage zu erfassen, ohne jedes Detail zu lesen."
+ },
+ {
+  "domain": "lv_globalverstehen",
+  "front": "Woran erkennt man die Hauptaussage eines Textes?",
+  "back": "Sie wird meist in Einleitung oder Schluss genannt und taucht in mehreren Abschnitten in anderer Form wieder auf."
+ },
+ {
+  "domain": "lv_globalverstehen",
+  "front": "Was prüft die Aufgabe Globalverstehen?",
+  "back": "Ob man Thema, Textsorte, Absicht und Gesamtaussage erkennt, nicht einzelne Zahlen oder Namen."
+ },
+ {
+  "domain": "lv_globalverstehen",
+  "front": "Warum sind Details meist keine Hauptaussage?",
+  "back": "Details belegen oder illustrieren die Hauptaussage. Eine Antwort, die nur eine Einzelheit nennt, ist deshalb meist zu eng."
+ },
+ {
+  "domain": "lv_globalverstehen",
+  "front": "Was ist eine Überschrift mit Fragefunktion im Globalverstehen?",
+  "back": "Sie wählt aus mehreren Titeln den, der den gesamten Text abdeckt. Zu enge oder zu weite Titel sind falsch."
+ },
+ {
+  "domain": "lv_globalverstehen",
+  "front": "Welche Signale zeigen die Textsorte Kommentar?",
+  "back": "Wertende Wörter, Argumente für eine Meinung und eine Schlussfolgerung des Autors."
+ },
+ {
+  "domain": "lv_globalverstehen",
+  "front": "Welche Signale zeigen die Textsorte Bericht?",
+  "back": "Sachliche Sprache, Angaben zu Ort, Zeit und Beteiligten sowie keine persönliche Wertung."
+ },
+ {
+  "domain": "lv_globalverstehen",
+  "front": "Woran erkennt man eine Einladung?",
+  "back": "An Termin, Ort, Anlass und einer Bitte um Teilnahme oder Anmeldung."
+ },
+ {
+  "domain": "lv_globalverstehen",
+  "front": "Was bedeutet Haltung des Autors?",
+  "back": "Seine erkennbare Einstellung zum Thema, etwa zustimmend, skeptisch, ablehnend oder neutral."
+ },
+ {
+  "domain": "lv_globalverstehen",
+  "front": "Welche Wörter zeigen eine skeptische Haltung?",
+  "back": "Zum Beispiel: allerdings, jedoch, fraglich, nicht belegt, bezweifeln, einschränken."
+ },
+ {
+  "domain": "lv_globalverstehen",
+  "front": "Was ist ein Distraktor im Globalverstehen?",
+  "back": "Eine falsche Antwort, die ein Detail aus dem Text aufgreift, aber nicht die Hauptaussage trifft."
+ },
+ {
+  "domain": "lv_globalverstehen",
+  "front": "Wie lässt sich ein Text mit Pro und Contra zusammenfassen?",
+  "back": "Als Gegenüberstellung von Argumenten ohne eigene Wertung, wenn der Autor keine Partei ergreift."
+ },
+ {
+  "domain": "lv_globalverstehen",
+  "front": "Was heißt Textfunktion?",
+  "back": "Der Zweck des Textes, zum Beispiel informieren, auffordern, überzeugen oder unterhalten."
+ },
+ {
+  "domain": "lv_globalverstehen",
+  "front": "Woran erkennt man einen appellativen Text?",
+  "back": "An Aufforderungen, Empfehlungen und Imperativen oder Modalverben wie sollten, müssen."
+ },
+ {
+  "domain": "lv_globalverstehen",
+  "front": "Was ist eine Zusammenfassung des Textes in einem Satz?",
+  "back": "Ein Satz, der Thema und zentrale Aussage nennt und auf Einzelheiten verzichtet."
+ },
+ {
+  "domain": "lv_globalverstehen",
+  "front": "Was bedeutet Rückschluss ziehen?",
+  "back": "Aus Angaben im Text eine Folgerung ableiten, die nicht wörtlich dasteht, aber logisch daraus folgt."
+ },
+ {
+  "domain": "lv_globalverstehen",
+  "front": "Warum ist Aufmerksamkeit bei Verneinungen wichtig?",
+  "back": "Wörter wie nicht, kein, kaum oder nur kehren die Bedeutung um und werden in falschen Antworten oft versteckt."
+ },
+ {
+  "domain": "lv_globalverstehen",
+  "front": "Was ist ein Zwischentitel?",
+  "back": "Eine kurze Überschrift innerhalb eines Textes, die den folgenden Abschnitt ankündigt."
+ },
+ {
+  "domain": "lv_globalverstehen",
+  "front": "Was zeigt das Wort jedoch im Text?",
+  "back": "Einen Gegensatz zu dem, was davor gesagt wurde, oft mit einer Einschränkung."
+ },
+ {
+  "domain": "lv_globalverstehen",
+  "front": "Was ist die Aufgabe der Einleitung eines Fachartikels?",
+  "back": "Sie führt in das Thema ein und nennt häufig Fragestellung oder Ziel."
+ },
+ {
+  "domain": "lv_globalverstehen",
+  "front": "Woran erkennt man eine Meinungsäußerung?",
+  "back": "An Wertungen, Adjektiven wie wichtig oder bedenklich und Formulierungen wie meines Erachtens."
+ },
+ {
+  "domain": "lv_globalverstehen",
+  "front": "Was ist der Unterschied zwischen Thema und Hauptaussage?",
+  "back": "Das Thema nennt, worum es geht, die Hauptaussage sagt, was über das Thema ausgesagt wird."
+ },
+ {
+  "domain": "lv_globalverstehen",
+  "front": "Wie geht man mit unbekannten Wörtern beim globalen Lesen um?",
+  "back": "Man erschließt sie aus dem Zusammenhang und verzichtet darauf, jedes Wort nachzuschlagen."
+ },
+ {
+  "domain": "lv_globalverstehen",
+  "front": "Was bedeutet Adressat eines Textes?",
+  "back": "Die Person oder Gruppe, an die sich der Text richtet, zum Beispiel Erstsemester oder Lehrende."
+ },
+ {
+  "domain": "lv_globalverstehen",
+  "front": "Warum sind Zahlen im Globalverstehen selten entscheidend?",
+  "back": "Weil es um Gesamtaussage und Absicht geht, nicht um einzelne Daten, die eher im Detailverstehen gefragt sind."
+ },
+ {
+  "domain": "lv_detailverstehen",
+  "front": "Was bedeutet Detailverstehen beim Lesen?",
+  "back": "Man entnimmt einem Text genaue Einzelinformationen wie Zahlen, Fristen, Gründe oder Bedingungen und prüft Aussagen gegen den Wortlaut."
+ },
+ {
+  "domain": "lv_detailverstehen",
+  "front": "Wie erkennt man in einer Multiple-Choice-Aufgabe zum Lesen eine Falle durch Umformulierung?",
+  "back": "Ein Distraktor verwendet Wörter aus dem Text, aber die Aussage ist verändert, etwa durch ein anderes Subjekt, eine andere Zahl oder eine Verneinung."
+ },
+ {
+  "domain": "lv_detailverstehen",
+  "front": "Welche Signalwörter weisen auf eine Einschränkung im Text hin?",
+  "back": "Zum Beispiel nur, lediglich, ausschließlich, in der Regel, sofern, es sei denn und mit Ausnahme von."
+ },
+ {
+  "domain": "lv_detailverstehen",
+  "front": "Was ist der Unterschied zwischen einer Aussage im Text und einer Schlussfolgerung daraus?",
+  "back": "Eine Aussage steht ausdrücklich im Text. Eine Schlussfolgerung (Inferenz) wird aus mehreren Angaben logisch abgeleitet und steht nicht wörtlich da."
+ },
+ {
+  "domain": "lv_detailverstehen",
+  "front": "Wie geht man bei Fragen vor, die nach einer falschen Aussage fragen?",
+  "back": "Man prüft jede Option am Text und sucht diejenige, die dem Text widerspricht oder etwas behauptet, das dort nicht steht."
+ },
+ {
+  "domain": "lv_detailverstehen",
+  "front": "Was bedeutet das Wort 'Voraussetzung' in einem Hochschultext?",
+  "back": "Eine Bedingung, die erfüllt sein muss, bevor etwas möglich wird, zum Beispiel ein Nachweis oder eine bestimmte Zahl von Leistungspunkten."
+ },
+ {
+  "domain": "lv_detailverstehen",
+  "front": "Warum sollte man Zahlen im Lesetext immer nachrechnen?",
+  "back": "Fragen testen oft Summen, Differenzen oder Prozentwerte, und die Optionen enthalten typische Rechenfehler wie vertauschte Teilbeträge."
+ },
+ {
+  "domain": "lv_detailverstehen",
+  "front": "Was zeigt die Formulierung 'die Autorin räumt ein' an?",
+  "back": "Die Autorin gibt einen Punkt zu, der ihrer eigenen These teilweise widerspricht oder sie begrenzt."
+ },
+ {
+  "domain": "lv_detailverstehen",
+  "front": "Welche Funktion hat 'jedoch' oder 'dagegen' in einem Lesetext?",
+  "back": "Es leitet einen Gegensatz ein. Danach steht oft die eigentliche Aussage oder Einschränkung, nach der Fragen gestellt werden."
+ },
+ {
+  "domain": "lv_detailverstehen",
+  "front": "Was ist eine Hypothese?",
+  "back": "Eine überprüfbare Annahme, die in einer Untersuchung bestätigt oder widerlegt werden soll."
+ },
+ {
+  "domain": "lv_detailverstehen",
+  "front": "Was bedeutet 'nicht repräsentativ'?",
+  "back": "Die untersuchte Gruppe bildet die gesamte Bevölkerung nicht zuverlässig ab, deshalb lassen sich Ergebnisse nicht allgemein übertragen."
+ },
+ {
+  "domain": "lv_detailverstehen",
+  "front": "Was ist der Unterschied zwischen Korrelation und Kausalität?",
+  "back": "Bei einer Korrelation treten zwei Dinge gemeinsam auf. Kausalität heißt, dass das eine das andere verursacht, was eine Korrelation allein nicht beweist."
+ },
+ {
+  "domain": "lv_detailverstehen",
+  "front": "Wie liest man effizient nach Details?",
+  "back": "Man liest zuerst die Frage, markiert Schlüsselwörter, sucht die Stelle im Text und vergleicht dann genau mit den Optionen."
+ },
+ {
+  "domain": "lv_detailverstehen",
+  "front": "Was bedeutet 'Regelstudienzeit'?",
+  "back": "Die Zeit, in der ein Studiengang nach der Prüfungsordnung normalerweise abgeschlossen werden kann."
+ },
+ {
+  "domain": "lv_detailverstehen",
+  "front": "Was bedeutet 'Anspruch' in einem Hochschultext?",
+  "back": "Ein Recht, das jemand bei erfüllten Voraussetzungen geltend machen kann, zum Beispiel ein Anspruch auf Förderung oder auf einen weiteren Prüfungsversuch."
+ },
+ {
+  "domain": "lv_detailverstehen",
+  "front": "Was bedeutet 'Fachsemester' im Unterschied zu 'Hochschulsemester'?",
+  "back": "Das Fachsemester zählt die Semester im aktuellen Studienfach, das Hochschulsemester alle Semester an Hochschulen insgesamt."
+ },
+ {
+  "domain": "lv_detailverstehen",
+  "front": "Welche Bedeutung hat 'befristet'?",
+  "back": "Zeitlich begrenzt: ein Vertrag oder eine Regelung endet nach einer festgelegten Zeit."
+ },
+ {
+  "domain": "lv_detailverstehen",
+  "front": "Was versteht man unter einem Leistungsnachweis?",
+  "back": "Einen Beleg, dass Studierende bestimmte Prüfungen oder Leistungspunkte erbracht haben, etwa für Förderungen oder Zulassungen."
+ },
+ {
+  "domain": "lv_detailverstehen",
+  "front": "Wie unterscheidet sich 'Immatrikulation' von 'Rückmeldung'?",
+  "back": "Die Immatrikulation ist die erste Einschreibung an einer Hochschule. Die Rückmeldung ist die fristgerechte Bestätigung für ein weiteres Semester."
+ },
+ {
+  "domain": "lv_detailverstehen",
+  "front": "Was bedeutet 'Verschulung' in der Hochschuldebatte?",
+  "back": "Das Studium wird stark durch feste Pläne, Pflichtmodule und ständige Kontrolle geprägt, ähnlich wie in der Schule."
+ },
+ {
+  "domain": "lv_detailverstehen",
+  "front": "Wie prüft man eine Aussage, die nur teilweise im Text steht?",
+  "back": "Man vergleicht jede Teilinformation mit dem Wortlaut. Stimmt ein Teil nicht, ist die gesamte Aussage falsch."
+ },
+ {
+  "domain": "lv_detailverstehen",
+  "front": "Was zeigt eine Passivkonstruktion wie 'wird festgelegt' im Verwaltungstext?",
+  "back": "Die handelnde Person tritt zurück. Man muss im Text prüfen, wer handelt, etwa der Ausschuss, das Amt oder die Studierenden."
+ },
+ {
+  "domain": "lv_detailverstehen",
+  "front": "Wie erkennt man den Hauptgrund in einem Satz mit 'unter anderem'?",
+  "back": "Der Grund ist nur einer von mehreren. Wer nach der alleinigen Ursache gefragt wird, muss prüfen, ob der Text weitere Gründe nennt."
+ },
+ {
+  "domain": "lv_detailverstehen",
+  "front": "Was bedeutet 'Mehrwert' in einem Informationstext?",
+  "back": "Ein zusätzlicher Nutzen, der über das Erwartete oder Notwendige hinausgeht."
+ },
+ {
+  "domain": "lv_detailverstehen",
+  "front": "Was ist ein häufiger Fehler bei Detailaufgaben mit Schlüsselwörtern?",
+  "back": "Man wählt die Option mit denselben Wörtern wie im Text, obwohl sie die Aussage verfälscht. Entscheidend ist die Bedeutung, nicht die Wortgleichheit."
+ },
+ {
+  "domain": "lv_zuordnung",
+  "front": "Was bedeutet Zuordnung in einer Leseaufgabe?",
+  "back": "Man ordnet Personen, Situationen oder Aussagen dem passenden Text oder Angebot zu und achtet auf genau passende Merkmale."
+ },
+ {
+  "domain": "lv_zuordnung",
+  "front": "Was heißt Selektives Lesen?",
+  "back": "Man sucht gezielt bestimmte Informationen und überfliegt den Rest, ohne jeden Satz im Detail zu lesen."
+ },
+ {
+  "domain": "lv_zuordnung",
+  "front": "Wie geht man bei einer Zuordnungsaufgabe mit mehreren Anzeigen vor?",
+  "back": "Man liest zuerst die Situation, notiert die wichtigsten Wünsche und prüft dann jede Anzeige, bis alle Merkmale genau passen."
+ },
+ {
+  "domain": "lv_zuordnung",
+  "front": "Warum darf man bei der Zuordnung nicht nach einem einzelnen Stichwort entscheiden?",
+  "back": "Mehrere Anzeigen können dasselbe Wort enthalten. Nur wenn alle genannten Merkmale passen, ist die Zuordnung korrekt."
+ },
+ {
+  "domain": "lv_zuordnung",
+  "front": "Was ist ein Distraktor in der Zuordnung?",
+  "back": "Ein Text oder Angebot, das auf den ersten Blick passt, aber ein wichtiges Merkmal nicht erfüllt, zum Beispiel Preis, Zeit oder Zielgruppe."
+ },
+ {
+  "domain": "lv_zuordnung",
+  "front": "Wie liest man eine Frist im Text genau?",
+  "back": "Man achtet auf 'bis', 'ab', 'spätestens' und 'vor' und prüft, ob der Stichtag eingeschlossen oder ausgeschlossen ist."
+ },
+ {
+  "domain": "lv_zuordnung",
+  "front": "Was bedeutet 'Zielgruppe' in einer Anzeige?",
+  "back": "Die Personen, für die ein Angebot gedacht ist, zum Beispiel Erstsemester, Promovierende oder Studierende mit Kind."
+ },
+ {
+  "domain": "lv_zuordnung",
+  "front": "Was heißt 'ohne Voranmeldung'?",
+  "back": "Man muss sich vorher nicht anmelden und kann direkt vorbeikommen."
+ },
+ {
+  "domain": "lv_zuordnung",
+  "front": "Was bedeutet 'kostenpflichtig'?",
+  "back": "Für die Teilnahme oder Nutzung muss man Geld bezahlen."
+ },
+ {
+  "domain": "lv_zuordnung",
+  "front": "Was ist ein 'Merkblatt'?",
+  "back": "Ein kurzer Informationstext, der wichtige Regeln, Fristen oder Hinweise übersichtlich zusammenfasst."
+ },
+ {
+  "domain": "lv_zuordnung",
+  "front": "Wie sucht man in einer Prüfungsordnung eine bestimmte Regel?",
+  "back": "Man nutzt Paragrafenüberschriften und Schlüsselwörter zur Frage, statt von vorn zu lesen."
+ },
+ {
+  "domain": "lv_zuordnung",
+  "front": "Was zeigt die Formulierung 'in der Regel'?",
+  "back": "Es gilt meist, aber nicht immer. Es kann Ausnahmen geben, die man bei der Zuordnung beachten muss."
+ },
+ {
+  "domain": "lv_zuordnung",
+  "front": "Wie geht man vor, wenn zwei Angebote fast passen?",
+  "back": "Man vergleicht die Details noch einmal und sucht das Merkmal, das nur ein Angebot erfüllt, etwa Uhrzeit, Preis oder Voraussetzung."
+ },
+ {
+  "domain": "lv_zuordnung",
+  "front": "Was bedeutet 'Sprechstunde'?",
+  "back": "Eine feste Zeit, in der man eine Lehrperson oder Beratungsstelle persönlich oder online ansprechen kann."
+ },
+ {
+  "domain": "lv_zuordnung",
+  "front": "Was heißt 'Nachweis erbringen'?",
+  "back": "Man belegt eine Angabe mit einem Dokument, etwa einer Bescheinigung, einem Zeugnis oder einer Rechnung."
+ },
+ {
+  "domain": "lv_zuordnung",
+  "front": "Was bedeutet 'barrierefrei'?",
+  "back": "Orte, Dienste oder Materialien sind so gestaltet, dass auch Menschen mit Einschränkungen sie ohne fremde Hilfe nutzen können."
+ },
+ {
+  "domain": "lv_zuordnung",
+  "front": "Was ist 'Studienberatung'?",
+  "back": "Eine Stelle, die Studieninteressierte und Studierende zu Fachwahl, Studienverlauf und Problemen im Studium berät."
+ },
+ {
+  "domain": "lv_zuordnung",
+  "front": "Was ist eine 'Frist'?",
+  "back": "Ein festgelegter Zeitraum oder Termin, bis zu dem etwas erledigt sein muss."
+ },
+ {
+  "domain": "lv_zuordnung",
+  "front": "Warum lohnt sich das Unterstreichen in Zuordnungsaufgaben?",
+  "back": "Man behält Zahlen, Zeiten und Bedingungen im Blick und kann sie schnell mit mehreren Texten vergleichen."
+ },
+ {
+  "domain": "lv_zuordnung",
+  "front": "Was ist eine Aufwandsentschädigung?",
+  "back": "Ein Geldbetrag als Ausgleich für Zeit und Kosten bei einer Tätigkeit, ohne dass es ein regulärer Lohn ist."
+ },
+ {
+  "domain": "sprachbausteine_grammatik",
+  "front": "Wann steht der Konjunktiv II in der indirekten Rede?",
+  "back": "Wenn der Konjunktiv I mit dem Indikativ identisch ist, zum Beispiel bei sie haben. Dann weicht man auf hätten aus."
+ },
+ {
+  "domain": "sprachbausteine_grammatik",
+  "front": "Bildung Konjunktiv I von sein, dritte Person Singular",
+  "back": "Er sei. Sein ist das einzige Verb, das im Konjunktiv I alle Personen eigene Formen hat."
+ },
+ {
+  "domain": "sprachbausteine_grammatik",
+  "front": "Konjunktiv II der Vergangenheit: Bildungsmuster",
+  "back": "Hilfsverb im Konjunktiv II plus Partizip II, zum Beispiel er hätte gelesen oder sie wäre gekommen."
+ },
+ {
+  "domain": "sprachbausteine_grammatik",
+  "front": "Was drückt als ob mit Konjunktiv II aus?",
+  "back": "Einen irrealen Vergleich, zum Beispiel Er tut, als ob er alles wüsste."
+ },
+ {
+  "domain": "sprachbausteine_grammatik",
+  "front": "Vorgangspassiv oder Zustandspassiv: Der Antrag wird bearbeitet?",
+  "back": "Vorgangspassiv, denn die Handlung läuft. Das Zustandspassiv wäre Der Antrag ist bearbeitet."
+ },
+ {
+  "domain": "sprachbausteine_grammatik",
+  "front": "Wie bildet man das Perfekt Passiv?",
+  "back": "Mit sein, dem Partizip II und worden, zum Beispiel Der Text ist veröffentlicht worden."
+ },
+ {
+  "domain": "sprachbausteine_grammatik",
+  "front": "Passiversatz mit sich lassen",
+  "back": "Das Problem lässt sich lösen bedeutet Das Problem kann gelöst werden."
+ },
+ {
+  "domain": "sprachbausteine_grammatik",
+  "front": "Passiversatz mit sein plus zu",
+  "back": "Die Anmeldung ist online zu erledigen bedeutet Die Anmeldung muss oder kann online erledigt werden."
+ },
+ {
+  "domain": "sprachbausteine_grammatik",
+  "front": "Subjektloses Passiv: Beispiel",
+  "back": "Im Seminar wird viel diskutiert. Es gibt kein Subjekt, das Verb steht in der dritten Person Singular."
+ },
+ {
+  "domain": "sprachbausteine_grammatik",
+  "front": "Ersatzinfinitiv: Wann tritt er auf?",
+  "back": "Bei Modalverben und lassen im Perfekt mit einem zweiten Infinitiv, zum Beispiel Er hat die Prüfung nicht schreiben können."
+ },
+ {
+  "domain": "sprachbausteine_grammatik",
+  "front": "Genitivpräpositionen mit kausaler Bedeutung",
+  "back": "Wegen, aufgrund und infolge, zum Beispiel wegen des Regens. Trotz drückt dagegen einen Gegengrund aus."
+ },
+ {
+  "domain": "sprachbausteine_grammatik",
+  "front": "Präposition bei sich bewerben um",
+  "back": "Um mit Akkusativ: Sie bewirbt sich um ein Stipendium."
+ },
+ {
+  "domain": "sprachbausteine_grammatik",
+  "front": "Präposition bei abhängen",
+  "back": "Von mit Dativ: Der Erfolg hängt von der Finanzierung ab."
+ },
+ {
+  "domain": "sprachbausteine_grammatik",
+  "front": "Präposition bei sich handeln",
+  "back": "Um mit Akkusativ: Es handelt sich um ein heikles Thema."
+ },
+ {
+  "domain": "sprachbausteine_grammatik",
+  "front": "Präposition bei rechnen mit",
+  "back": "Mit und Dativ. Das Pronominaladverb lautet damit: Er rechnet damit, dass es klappt."
+ },
+ {
+  "domain": "sprachbausteine_grammatik",
+  "front": "Pronominaladverb zu bestehen auf",
+  "back": "Darauf. Beispiel: Er besteht darauf, dass die Frist eingehalten wird."
+ },
+ {
+  "domain": "sprachbausteine_grammatik",
+  "front": "Relativpronomen im Genitiv",
+  "back": "Dessen für maskulin und neutral Singular, deren für feminin Singular und alle Plurale."
+ },
+ {
+  "domain": "sprachbausteine_grammatik",
+  "front": "Relativsatz mit was",
+  "back": "Nach alles, nichts, etwas, vieles und substantivierten Superlativen: Alles, was im Skript steht."
+ },
+ {
+  "domain": "sprachbausteine_grammatik",
+  "front": "Partizip I als Attribut",
+  "back": "Drückt einen gleichzeitigen, andauernden Vorgang aus: die steigende Zahl bedeutet die Zahl, die steigt."
+ },
+ {
+  "domain": "sprachbausteine_grammatik",
+  "front": "Partizip II als Attribut",
+  "back": "Drückt einen abgeschlossenen oder passivischen Vorgang aus: die geforderten Unterlagen sind die Unterlagen, die gefordert werden."
+ },
+ {
+  "domain": "sprachbausteine_grammatik",
+  "front": "Erweitertes Partizipialattribut: Merkmal",
+  "back": "Eine Partizipialgruppe steht zwischen Artikel und Nomen, zum Beispiel die vom Amt ausgestellte Bescheinigung."
+ },
+ {
+  "domain": "sprachbausteine_grammatik",
+  "front": "Subjektive Bedeutung von sollen",
+  "back": "Gibt weiter, was andere behaupten, ohne es zu bestätigen: Er soll krank sein."
+ },
+ {
+  "domain": "sprachbausteine_grammatik",
+  "front": "Subjektive Bedeutung von müssen",
+  "back": "Eine sichere Schlussfolgerung: Das Licht brennt, er muss noch da sein."
+ },
+ {
+  "domain": "sprachbausteine_grammatik",
+  "front": "Subjektive Bedeutung von wollen",
+  "back": "Eine Behauptung des Subjekts über sich selbst, an der der Sprecher zweifelt: Er will alles gewusst haben."
+ },
+ {
+  "domain": "sprachbausteine_grammatik",
+  "front": "Futur II: Bildung und Funktion",
+  "back": "Werden plus Partizip II plus haben oder sein. Drückt eine Vermutung über Vergangenes oder eine bis dahin abgeschlossene Handlung aus."
+ },
+ {
+  "domain": "sprachbausteine_grammatik",
+  "front": "Infinitiv mit um zu",
+  "back": "Nennt einen Zweck bei gleichem Subjekt: Sie fährt nach Wien, um dort zu forschen."
+ },
+ {
+  "domain": "sprachbausteine_grammatik",
+  "front": "Unterschied damit und um zu",
+  "back": "Damit verlangt einen Nebensatz mit eigenem Subjekt, um zu steht bei gleichem Subjekt mit Infinitiv."
+ },
+ {
+  "domain": "sprachbausteine_grammatik",
+  "front": "Konzessiv: Welche Konjunktion drückt einen Gegengrund aus?",
+  "back": "Obwohl, obgleich oder wenngleich, zum Beispiel Obwohl sie kaum lernte, bestand sie."
+ },
+ {
+  "domain": "sprachbausteine_grammatik",
+  "front": "Verbstellung im Nebensatz",
+  "back": "Das konjugierte Verb steht am Ende: ..., weil er die Frist versäumt hat."
+ },
+ {
+  "domain": "sprachbausteine_grammatik",
+  "front": "Konjunktiv II von haben und sein",
+  "back": "Ich hätte, du hättest, er hätte; ich wäre, du wärest, er wäre."
+ },
+ {
+  "domain": "sprachbausteine_grammatik",
+  "front": "Plusquamperfekt: Bildung",
+  "back": "Hatte oder war plus Partizip II. Es drückt eine Handlung vor einem Zeitpunkt in der Vergangenheit aus."
+ },
+ {
+  "domain": "sprachbausteine_grammatik",
+  "front": "Je desto: Struktur",
+  "back": "Je plus Komparativ, desto plus Komparativ: Je komplexer die Frage, desto größer der Aufwand."
+ },
+ {
+  "domain": "sprachbausteine_grammatik",
+  "front": "N-Deklination: Merkmal",
+  "back": "Maskuline Nomen wie Student oder Kollege haben in allen Fällen außer dem Nominativ Singular die Endung en."
+ },
+ {
+  "domain": "sprachbausteine_grammatik",
+  "front": "Adjektivdeklination ohne Artikel im Plural Nominativ",
+  "back": "Endung e: positive Rückmeldungen."
+ },
+ {
+  "domain": "sprachbausteine_grammatik",
+  "front": "Adjektivdeklination nach bestimmtem Artikel im Dativ Singular",
+  "back": "Endung en: mit dem neuen Verfahren."
+ },
+ {
+  "domain": "sprachbausteine_grammatik",
+  "front": "Superlativ als Attribut",
+  "back": "Mit Artikel und Endung: die spannendste Vorlesung. Ohne Nomen steht am plus Superlativ."
+ },
+ {
+  "domain": "sprachbausteine_grammatik",
+  "front": "Wechselpräpositionen: Wann Dativ, wann Akkusativ?",
+  "back": "Dativ bei der Frage wo und Akkusativ bei der Frage wohin."
+ },
+ {
+  "domain": "sprachbausteine_grammatik",
+  "front": "Wortstellung mit Konnektor daher, deshalb",
+  "back": "Das Verb steht direkt nach dem Konnektor: Sie lernte viel, daher bestand sie die Prüfung."
+ },
+ {
+  "domain": "sprachbausteine_grammatik",
+  "front": "Unterschied seit, bis und ab bei Zeitangaben",
+  "back": "Seit nennt einen Beginn in der Vergangenheit, bis das späteste Ende, ab einen Beginn in der Zukunft."
+ },
+ {
+  "domain": "sprachbausteine_grammatik",
+  "front": "Präteritum starker Verben",
+  "back": "Mit Vokalwechsel und ohne Endung te: beginnen wird zu begann, nicht beginnte."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Was bedeutet „Exmatrikulation“?",
+  "back": "Die offizielle Beendigung der Einschreibung an einer Hochschule, zum Beispiel nach dem Abschluss oder bei Studienabbruch."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Was ist ein „Kommilitone“?",
+  "back": "Ein Mitstudierender, also jemand, der am selben Ort oder im selben Fach studiert."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Was versteht man unter „Immatrikulation“?",
+  "back": "Die Einschreibung an einer Hochschule, durch die man offiziell Studierender wird."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Wie heißt die Wendung für „eine Prüfung bestehen müssen, um weiterzukommen“?",
+  "back": "Man muss eine Prüfung „ablegen“ und „bestehen“. Beide Verben bilden feste Verbindungen mit „Prüfung“."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Was bedeutet „Regelstudienzeit“?",
+  "back": "Die Anzahl der Semester, in denen ein Studium laut Prüfungsordnung normalerweise abgeschlossen werden kann."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Was ist ein „Exposé“?",
+  "back": "Eine kurze schriftliche Skizze eines Forschungsvorhabens mit Fragestellung, Methode und Zeitplan."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Was bedeutet „Nachteilsausgleich“?",
+  "back": "Eine Regelung, die Studierenden mit Behinderung oder Erkrankung angepasste Prüfungsbedingungen ermöglicht."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Welche Präposition folgt auf „sich bewerben“?",
+  "back": "„Sich um etwas bewerben“, zum Beispiel um ein Stipendium oder einen Studienplatz."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Welche Präposition folgt auf „verweisen“?",
+  "back": "„Auf etwas verweisen“, zum Beispiel auf eine Studie oder eine Quelle."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Welche Präposition folgt auf „verfügen“?",
+  "back": "„Über etwas verfügen“, zum Beispiel über Kenntnisse oder Räume."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Wie lautet die feste Verbindung mit „Beitrag“?",
+  "back": "Man „leistet einen Beitrag“ zu einem Thema oder zur Forschung."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Wie lautet die feste Verbindung mit „Widerspruch“?",
+  "back": "Man „legt Widerspruch ein“, zum Beispiel gegen einen Bescheid oder eine Bewertung."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Wie lautet die feste Verbindung mit „Antrag“?",
+  "back": "Man „stellt einen Antrag“ und „reicht“ ihn ein."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Was bedeutet „repräsentativ“ bei einer Umfrage?",
+  "back": "Die Stichprobe bildet die Gesamtheit so ab, dass sich verlässliche Aussagen über sie treffen lassen."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Was ist eine „Hypothese“?",
+  "back": "Eine vorläufige, überprüfbare Annahme, die durch Untersuchung bestätigt oder widerlegt werden soll."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Was bedeutet „Quellenkritik“?",
+  "back": "Die Prüfung einer Quelle auf Herkunft, Autor, Adressat und Absicht, bevor man sie verwendet."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Was ist ein „Tutorium“?",
+  "back": "Eine von Studierenden höheren Semesters geleitete Veranstaltung zur Vertiefung und Übung des Lernstoffs."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Was bedeutet „Leistungspunkt“ (ECTS)?",
+  "back": "Eine Einheit, die den Arbeitsaufwand eines Moduls misst. Ein Punkt entspricht etwa 25 bis 30 Arbeitsstunden."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Was ist ein „Prüfungsausschuss“?",
+  "back": "Das Gremium einer Hochschule, das über Prüfungsangelegenheiten entscheidet, etwa über Anerkennungen und Nachteilsausgleiche."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Was bedeutet „Fachsemester“?",
+  "back": "Ein Semester, das im jeweiligen Studienfach verbracht wurde. Beurlaubte Semester zählen nicht dazu."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Was ist der Unterschied zwischen „Hochschulsemester“ und „Fachsemester“?",
+  "back": "Hochschulsemester zählen alle Semester an Hochschulen, Fachsemester nur die im aktuellen Studienfach."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Was bedeutet „Beurlaubung“ im Studium?",
+  "back": "Eine Unterbrechung des Studiums aus wichtigem Grund, bei der man eingeschrieben bleibt, aber nicht studiert."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Was versteht man unter „Plagiat“?",
+  "back": "Die Übernahme fremder Gedanken oder Texte, ohne die Quelle anzugeben."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Was bedeutet „Gutachten“ bei einer Abschlussarbeit?",
+  "back": "Die schriftliche fachliche Bewertung einer Arbeit durch eine Prüferin oder einen Prüfer."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Wie heißt die Bewertung „mit Auszeichnung“ auf Latein?",
+  "back": "„Summa cum laude“, die beste Note bei Promotionen."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Was bedeutet „Lehrstuhl“?",
+  "back": "Eine Professur einschließlich ihrer Mitarbeitenden und Ausstattung, die ein Fachgebiet vertritt."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Was ist eine „Sprechstunde“?",
+  "back": "Ein fester Zeitraum, in dem Lehrende ohne Voranmeldung oder mit Termin für Fragen zur Verfügung stehen."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Was bedeutet „Semesterbeitrag“?",
+  "back": "Die Gebühr, die Studierende jedes Semester an die Hochschule und das Studierendenwerk zahlen."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Was bedeutet „anrechnen“ in Bezug auf Studienleistungen?",
+  "back": "Anderswo erbrachte Leistungen werden im eigenen Studiengang anerkannt und gelten als erbracht."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Was ist ein „Kolloquium“?",
+  "back": "Eine wissenschaftliche Gesprächsrunde oder mündliche Prüfung, in der Ergebnisse vorgestellt und diskutiert werden."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Was bedeutet „promovieren“?",
+  "back": "Eine Doktorarbeit schreiben und verteidigen, um den Doktortitel zu erwerben."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Was heißt „etwas ausarbeiten“ im Studium?",
+  "back": "Eine Aufgabe oder ein Konzept sorgfältig und detailliert schriftlich entwickeln."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Was bedeutet „Literaturverzeichnis“?",
+  "back": "Eine Liste aller in einer Arbeit verwendeten Quellen am Ende des Textes."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Was bedeutet „Studienberatung“?",
+  "back": "Eine Stelle der Hochschule, die zu Studienwahl, Organisation, Fristen und Problemen im Studium informiert."
+ },
+ {
+  "domain": "sprachbausteine_wortschatz",
+  "front": "Was bedeutet „Seminararbeit“?",
+  "back": "Eine schriftliche Arbeit, die Studierende im Rahmen eines Seminars zu einem eingegrenzten Thema verfassen."
+ },
+ {
+  "domain": "hv_vortrag",
+  "front": "Vortrag: Was ist ein Schlüsselbegriff in der Mitschrift?",
+  "back": "Ein Wort, das den Kern einer Aussage trägt und beim Nachlesen die ganze Idee wieder abrufbar macht."
+ },
+ {
+  "domain": "hv_vortrag",
+  "front": "Mitschrift: Warum nicht jeden Satz notieren?",
+  "back": "Wörtliches Mitschreiben beansprucht die Aufmerksamkeit, sodass man zu wenig versteht und verarbeitet."
+ },
+ {
+  "domain": "hv_vortrag",
+  "front": "Kernaussage eines Vortrags",
+  "back": "Die zentrale These, die der Sprecher beweisen oder erklären will. Sie steht meist in der Einleitung und im Fazit."
+ },
+ {
+  "domain": "hv_vortrag",
+  "front": "Signalwörter für Gliederung im Vortrag",
+  "back": "Erstens, zweitens, zum Schluss, kommen wir zu, zusammenfassend. Sie zeigen, wo ein neuer Abschnitt beginnt."
+ },
+ {
+  "domain": "hv_vortrag",
+  "front": "Wie erkennt man die Haltung des Sprechers?",
+  "back": "An wertenden Wörtern, Modalpartikeln und Einschränkungen, etwa leider, erstaunlicherweise oder in gewisser Weise."
+ },
+ {
+  "domain": "hv_vortrag",
+  "front": "Abkürzungen in der Mitschrift",
+  "back": "Gängige Zeichen wie Pfeil für führt zu, Gleichheitszeichen für bedeutet oder Doppelpunkt sparen Zeit beim Notieren."
+ },
+ {
+  "domain": "hv_vortrag",
+  "front": "Was bedeutet Relativierung im Vortrag?",
+  "back": "Der Sprecher schwächt eine Aussage ab, zum Beispiel durch meist, unter Umständen oder eher."
+ },
+ {
+  "domain": "hv_vortrag",
+  "front": "Hörverstehen: Detail oder Global?",
+  "back": "Globalverstehen erfasst Thema und Hauptaussage, Detailverstehen einzelne Zahlen, Namen oder Begründungen."
+ },
+ {
+  "domain": "hv_vortrag",
+  "front": "Wozu dienen Beispiele im Vortrag?",
+  "back": "Sie machen abstrakte Aussagen anschaulich. Man notiert sie knapp und ordnet sie der passenden These zu."
+ },
+ {
+  "domain": "hv_vortrag",
+  "front": "Wie geht man mit unbekannten Wörtern beim Hören um?",
+  "back": "Nicht hängen bleiben, sondern aus Kontext und Wortbildung erschließen und weiter zuhören."
+ },
+ {
+  "domain": "hv_vortrag",
+  "front": "Pro- und Contra-Argumente beim Hören",
+  "back": "Man trennt in der Mitschrift die Argumente für und gegen eine Position, etwa in zwei Spalten."
+ },
+ {
+  "domain": "hv_vortrag",
+  "front": "Zahlen im Hörtext sicher erfassen",
+  "back": "Zahl, Einheit und Bezugsgröße immer zusammen notieren, zum Beispiel 41 Prozent der Erstsemester."
+ },
+ {
+  "domain": "hv_vortrag",
+  "front": "Was ist ein Fazit im Vortrag?",
+  "back": "Die Zusammenfassung am Ende, oft mit Wörtern wie insgesamt oder zusammenfassend eingeleitet."
+ },
+ {
+  "domain": "hv_vortrag",
+  "front": "Redundanz im gesprochenen Vortrag",
+  "back": "Wiederholungen und Umschreibungen helfen den Zuhörern, kommen aber in der Mitschrift nur einmal vor."
+ },
+ {
+  "domain": "hv_vortrag",
+  "front": "Was ist eine Überleitung?",
+  "back": "Ein Satz, der zwei Abschnitte verbindet, zum Beispiel Damit komme ich zum nächsten Punkt."
+ },
+ {
+  "domain": "hv_vortrag",
+  "front": "Was zeigt ein rhetorisches Fragen im Vortrag an?",
+  "back": "Es lenkt die Aufmerksamkeit auf eine These. Eine Antwort des Publikums wird nicht erwartet."
+ },
+ {
+  "domain": "hv_vortrag",
+  "front": "Sprechtempo und Betonung beim Hören",
+  "back": "Betonte Wörter und Pausen markieren oft wichtige Aussagen und Gliederungspunkte."
+ },
+ {
+  "domain": "hv_vortrag",
+  "front": "Worauf achtet man bei Verneinungen im Hörtext?",
+  "back": "Nicht, kein, weder noch und Wörter wie kaum drehen die Aussage um und werden leicht überhört."
+ },
+ {
+  "domain": "hv_vortrag",
+  "front": "Hörtext oder Folie: Was gilt bei Widerspruch?",
+  "back": "Im Hörtext zählt das Gesagte. Die Folie zeigt oft nur Stichwörter."
+ },
+ {
+  "domain": "hv_vortrag",
+  "front": "Was ist ein Exkurs?",
+  "back": "Ein Seitenaspekt, der vom Hauptthema abweicht. Man erkennt ihn an Wendungen wie am Rande bemerkt."
+ },
+ {
+  "domain": "hv_vortrag",
+  "front": "Typische Wendungen für eine Einschränkung",
+  "back": "Allerdings, jedoch, zwar aber, mit Einschränkung. Sie signalisieren, dass eine Aussage nicht uneingeschränkt gilt."
+ },
+ {
+  "domain": "hv_vortrag",
+  "front": "Mitschrift: Wie zeigt man Hierarchie?",
+  "back": "Durch Einrücken, Nummerierung und Unterstreichen. Oberbegriffe stehen links, Beispiele rechts eingerückt."
+ },
+ {
+  "domain": "hv_vortrag",
+  "front": "Warum Stichpunkte statt ganzer Sätze?",
+  "back": "Stichpunkte sparen Zeit und zwingen zum Auswählen, sodass man das Wesentliche besser behält."
+ },
+ {
+  "domain": "hv_vortrag",
+  "front": "Wie erkennt man Zitate im Vortrag?",
+  "back": "An Einleitungen wie laut, nach Meinung von oder wie X schreibt. Die Quelle wird in der Mitschrift vermerkt."
+ },
+ {
+  "domain": "hv_vortrag",
+  "front": "Was bedeutet eine Prognose im Vortrag?",
+  "back": "Eine begründete Vorhersage über künftige Entwicklungen, eingeleitet mit Wörtern wie vermutlich oder in Zukunft."
+ },
+ {
+  "domain": "hv_interview",
+  "front": "Woran erkennt man im Interview die Haltung des Sprechers?",
+  "back": "An bewertenden Wörtern, Modalpartikeln, Betonung und Formulierungen wie „leider“, „zum Glück“ oder „ehrlich gesagt“."
+ },
+ {
+  "domain": "hv_interview",
+  "front": "Was ist die Kernaussage eines Interviewabschnitts?",
+  "back": "Der zentrale Gedanke, den man in einem Satz zusammenfassen kann und der die Details zusammenhält."
+ },
+ {
+  "domain": "hv_interview",
+  "front": "Was bedeutet „Detail verstehen“ beim Hören?",
+  "back": "Einzelne Angaben wie Zahlen, Namen, Gründe oder Orte genau zu erfassen und richtig zuzuordnen."
+ },
+ {
+  "domain": "hv_interview",
+  "front": "Wie unterscheidet man Meinung und Tatsache im Interview?",
+  "back": "Meinungen enthalten Wertungen oder Signalwörter („ich finde“), Tatsachen lassen sich überprüfen."
+ },
+ {
+  "domain": "hv_interview",
+  "front": "Welche Signalwörter zeigen eine Einschränkung an?",
+  "back": "Zum Beispiel „allerdings“, „jedoch“, „dennoch“, „einerseits ... andererseits“ und „nur bedingt“."
+ },
+ {
+  "domain": "hv_interview",
+  "front": "Was bedeutet „Distanzierung“ in einem Interview?",
+  "back": "Der Sprecher macht deutlich, dass er eine Aussage nicht teilt, etwa mit „angeblich“ oder „wie behauptet wird“."
+ },
+ {
+  "domain": "hv_interview",
+  "front": "Wie erkennt man einen Themenwechsel im Interview?",
+  "back": "An Wendungen wie „dazu kommt“, „was ich noch erwähnen möchte“ oder „zu einem anderen Punkt“."
+ },
+ {
+  "domain": "hv_interview",
+  "front": "Was ist ein „Beispiel“ als Funktion im Gespräch?",
+  "back": "Ein konkreter Fall, der eine allgemeine Aussage veranschaulicht, oft mit „zum Beispiel“ eingeleitet."
+ },
+ {
+  "domain": "hv_interview",
+  "front": "Was bedeutet „Schlussfolgerung ziehen“ beim Hörverstehen?",
+  "back": "Aus mehreren Aussagen einen Schluss ableiten, der nicht wörtlich genannt wird."
+ },
+ {
+  "domain": "hv_interview",
+  "front": "Warum helfen Zahlen im Gespräch beim Verstehen?",
+  "back": "Sie belegen Aussagen, grenzen sie ein und werden häufig in Aufgaben gezielt abgefragt."
+ },
+ {
+  "domain": "hv_interview",
+  "front": "Was zeigt „Ironie“ im Interview?",
+  "back": "Der Sprecher meint das Gegenteil des Gesagten, erkennbar an Tonfall oder Übertreibung."
+ },
+ {
+  "domain": "hv_interview",
+  "front": "Was bedeutet „Zustimmung“ in Gesprächen?",
+  "back": "Der Sprecher bejaht eine Aussage, z. B. mit „genau“, „da stimme ich zu“ oder „das sehe ich auch so“."
+ },
+ {
+  "domain": "hv_interview",
+  "front": "Was bedeutet „Widerspruch“ in Gesprächen?",
+  "back": "Der Sprecher lehnt eine Aussage ab, z. B. mit „das sehe ich anders“ oder „so einfach ist es nicht“."
+ },
+ {
+  "domain": "hv_interview",
+  "front": "Wie erkennt man eine Begründung beim Hören?",
+  "back": "An Konnektoren wie „weil“, „denn“, „da“, „deshalb“ und „aus diesem Grund“."
+ },
+ {
+  "domain": "hv_interview",
+  "front": "Was ist eine Zusammenfassung des Gehörten?",
+  "back": "Eine knappe Wiedergabe der wichtigsten Aussagen in eigenen Worten, ohne Details und Beispiele."
+ },
+ {
+  "domain": "hv_interview",
+  "front": "Welche Rolle hat die Moderatorin in einem Interview?",
+  "back": "Sie leitet das Gespräch, stellt Fragen, lenkt Themen und fasst gelegentlich zusammen."
+ },
+ {
+  "domain": "hv_interview",
+  "front": "Wie wird ein Vorschlag im Gespräch eingeleitet?",
+  "back": "Etwa mit „ich würde vorschlagen“, „wie wäre es, wenn“ oder „man könnte“."
+ },
+ {
+  "domain": "hv_interview",
+  "front": "Warum sollte man Aufgaben vor dem Hören lesen?",
+  "back": "Man erkennt, auf welche Informationen zu achten ist, und kann gezielt zuhören."
+ },
+ {
+  "domain": "hv_interview",
+  "front": "Was bedeutet „Paraphrase“ in Hörverstehensaufgaben?",
+  "back": "Die Antwortoption gibt die Aussage mit anderen Worten wieder, statt sie wörtlich zu wiederholen."
+ },
+ {
+  "domain": "hv_interview",
+  "front": "Woran erkennt man eine Prognose im Gespräch?",
+  "back": "An Zukunftsformen und Wörtern wie „voraussichtlich“, „wird“, „künftig“ oder „es ist zu erwarten“."
+ },
+ {
+  "domain": "hv_vorlesung",
+  "front": "Vorlesung: Was ist ein Skript?",
+  "back": "Eine schriftliche Fassung oder Zusammenfassung der Lehrveranstaltung. Es ersetzt die eigene Mitschrift nicht vollständig."
+ },
+ {
+  "domain": "hv_vorlesung",
+  "front": "Seminar oder Vorlesung?",
+  "back": "In der Vorlesung spricht überwiegend die Dozentin, im Seminar wird diskutiert und mitgearbeitet."
+ },
+ {
+  "domain": "hv_vorlesung",
+  "front": "Was ist ein Handout im Seminar?",
+  "back": "Ein Blatt mit Gliederung, Kernaussagen und Literaturangaben, das Referierende an die Teilnehmenden verteilen."
+ },
+ {
+  "domain": "hv_vorlesung",
+  "front": "Was bedeutet s.t. und c.t. bei Uhrzeiten?",
+  "back": "Sine tempore heißt pünktlich, cum tempore heißt eine akademische Viertelstunde später, also 10 c.t. gleich 10.15 Uhr."
+ },
+ {
+  "domain": "hv_vorlesung",
+  "front": "Definition im Vorlesungston",
+  "back": "Wendungen wie versteht man unter, bezeichnet man als oder ist definiert als leiten eine Begriffsbestimmung ein."
+ },
+ {
+  "domain": "hv_vorlesung",
+  "front": "Was ist ein Lehrziel?",
+  "back": "Das, was Studierende nach der Veranstaltung können oder wissen sollen. Es erklärt oft, was prüfungsrelevant ist."
+ },
+ {
+  "domain": "hv_vorlesung",
+  "front": "Hinweis auf Klausurrelevanz erkennen",
+  "back": "Äußerungen wie das sollten Sie sich merken oder das ist klausurrelevant markieren wichtige Inhalte."
+ },
+ {
+  "domain": "hv_vorlesung",
+  "front": "Wie folgt man einem Fachvortrag mit vielen Fachbegriffen?",
+  "back": "Begriffe in der Mitschrift sammeln, Definitionen notieren und später im Glossar nachschlagen."
+ },
+ {
+  "domain": "hv_vorlesung",
+  "front": "Was bedeutet eine These im Seminar?",
+  "back": "Eine begründbare Behauptung, die diskutiert und mit Belegen gestützt oder widerlegt wird."
+ },
+ {
+  "domain": "hv_vorlesung",
+  "front": "Was ist ein Impulsreferat?",
+  "back": "Ein kurzer Beitrag zu Beginn einer Sitzung, der die Diskussion anregen soll."
+ },
+ {
+  "domain": "hv_vorlesung",
+  "front": "Gegenargument im Seminar erkennen",
+  "back": "Mit Wörtern wie dagegen, hingegen oder man könnte einwenden wird ein Einwand eingeleitet."
+ },
+ {
+  "domain": "hv_vorlesung",
+  "front": "Wie bittet man im Seminar um Wiederholung?",
+  "back": "Mit Formulierungen wie Könnten Sie das bitte noch einmal erklären oder Ich habe den Zusammenhang nicht verstanden."
+ },
+ {
+  "domain": "hv_vorlesung",
+  "front": "Was zeigt ein Exkurs in der Vorlesung?",
+  "back": "Der Dozent weicht kurz vom Thema ab, um einen Zusammenhang zu verdeutlichen, kehrt aber zurück."
+ },
+ {
+  "domain": "hv_vorlesung",
+  "front": "Zusammenfassung der letzten Sitzung",
+  "back": "Sie steht am Anfang und führt neue Inhalte ein. Hinweise darauf beginnen oft mit letzte Woche oder wie wir gesehen haben."
+ },
+ {
+  "domain": "hv_vorlesung",
+  "front": "Was ist ein Beleg im Seminar?",
+  "back": "Eine Quelle, ein Datum oder eine Studie, die eine Aussage stützt. Man nennt sie meist mit Namen und Jahr."
+ },
+ {
+  "domain": "hv_vorlesung",
+  "front": "Wie kennzeichnet der Dozent Beispiele?",
+  "back": "Mit Wendungen wie zum Beispiel, nehmen wir an oder stellen Sie sich vor."
+ },
+ {
+  "domain": "hv_vorlesung",
+  "front": "Was ist Peer-Feedback?",
+  "back": "Rückmeldung von gleichgestellten Teilnehmenden, etwa zu einem Referat oder Textentwurf."
+ },
+ {
+  "domain": "hv_vorlesung",
+  "front": "Fachbegriff oder Alltagswort?",
+  "back": "Viele Wörter haben in der Wissenschaft eine engere Bedeutung, etwa Theorie, Modell oder Test."
+ },
+ {
+  "domain": "hv_vorlesung",
+  "front": "Wie bereitet man sich auf eine Seminardiskussion vor?",
+  "back": "Den Text lesen, Kernthesen markieren und zwei bis drei Fragen oder Einwände notieren."
+ },
+ {
+  "domain": "hv_vorlesung",
+  "front": "Was bedeutet Anwesenheitspflicht?",
+  "back": "Studierende müssen an einer bestimmten Zahl von Sitzungen teilnehmen, um einen Leistungsnachweis zu erhalten."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "Abstract",
+  "back": "Kurze Zusammenfassung einer Arbeit mit Fragestellung, Methode und Ergebnissen."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "These",
+  "back": "Eine zentrale Behauptung, die in einer Arbeit begründet und mit Belegen gestützt wird."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "Hypothese",
+  "back": "Eine überprüfbare Annahme über einen Zusammenhang, die durch Daten bestätigt oder widerlegt werden kann."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "Wozu dient ein Exzerpt?",
+  "back": "Es hält die wichtigsten Gedanken eines gelesenen Textes in eigenen Worten oder als Zitat fest."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "Plagiat",
+  "back": "Die Übernahme fremder Gedanken oder Texte ohne Quellenangabe. Das gilt auch für sinngemäße Übernahmen."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "Wofür steht ebd. in Fußnoten?",
+  "back": "Für ebenda: dieselbe Quelle wie in der Angabe unmittelbar davor."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "Wofür steht a. a. O.?",
+  "back": "Für am angegebenen Ort: Verweis auf eine bereits vollständig genannte Quelle."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "Wofür steht vgl. bei einer Quelle?",
+  "back": "Für vergleiche: Die Aussage wurde sinngemäß, nicht wörtlich übernommen."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "Wofür steht et al.?",
+  "back": "Für et alii, also und weitere Autorinnen und Autoren. Man kürzt damit lange Verfasserlisten."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "Primärquelle",
+  "back": "Ursprüngliches Material wie Originaltext, Rohdaten, Briefe oder eigene Erhebungen."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "Sekundärquelle",
+  "back": "Text, der andere Quellen auswertet oder zusammenfasst, etwa ein Lehrbuch."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "Peer-Review",
+  "back": "Begutachtung eines Beitrags durch unabhängige Fachleute vor der Veröffentlichung."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "Validität",
+  "back": "Gültigkeit: Ein Test misst tatsächlich das Merkmal, das er messen soll."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "Reliabilität",
+  "back": "Zuverlässigkeit: Wiederholte Messungen liefern unter gleichen Bedingungen ähnliche Ergebnisse."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "Stichprobe",
+  "back": "Ausgewählte Teilgruppe, die die Grundgesamtheit möglichst gut abbilden soll."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "Grundgesamtheit",
+  "back": "Alle Personen oder Objekte, über die eine Studie Aussagen treffen will."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "Korrelation",
+  "back": "Statistischer Zusammenhang zweier Merkmale, der noch nichts über Ursache und Wirkung sagt."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "Kausalität",
+  "back": "Ursache-Wirkung-Beziehung, die zusätzlich zu einem statistischen Zusammenhang belegt werden muss."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "signifikant",
+  "back": "Statistisch bedeutsam, ein Unterschied ist sehr wahrscheinlich nicht durch Zufall entstanden."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "tendenziell",
+  "back": "In eine bestimmte Richtung weisend, aber nicht ausnahmslos gültig."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "explizit und implizit",
+  "back": "Explizit heißt ausdrücklich gesagt, implizit heißt nicht gesagt, aber mitgemeint."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "Evidenz",
+  "back": "Nachprüfbare Belege, die eine Aussage stützen."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "Paraphrase",
+  "back": "Sinngemäße Wiedergabe eines Textes mit eigenen Worten, die trotzdem belegt werden muss."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "Direktes und indirektes Zitat",
+  "back": "Direkt: wörtlich in Anführungszeichen. Indirekt: sinngemäß mit vgl. oder Beleg."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "Wie kennzeichnet man eine Auslassung im Zitat?",
+  "back": "Mit drei Punkten in eckigen Klammern: [...]."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "Konjunktiv I in der indirekten Rede",
+  "back": "Distanzierte Wiedergabe fremder Aussagen, z. B. er sagte, sie habe zugestimmt."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "Ersatzform für den Konjunktiv I",
+  "back": "Ist die Konjunktiv-I-Form mit dem Indikativ identisch, nimmt man den Konjunktiv II, z. B. sie hätten."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "Hedging",
+  "back": "Abschwächung von Aussagen durch Wörter wie möglicherweise, scheinen oder deuten darauf hin."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "Nominalstil",
+  "back": "Stil mit vielen Nomen und Funktionsverbgefüge, typisch für Fach- und Verwaltungstexte."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "Funktionsverbgefüge",
+  "back": "Feste Verbindung aus Nomen und Verb, die ein Verb ersetzt, z. B. in Betracht ziehen für berücksichtigen."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "Vorgangspassiv",
+  "back": "Werden plus Partizip II beschreibt den Vorgang selbst: Die Daten werden ausgewertet."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "Zustandspassiv",
+  "back": "Sein plus Partizip II beschreibt das Ergebnis: Die Daten sind ausgewertet."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "Passiversatzform mit lassen",
+  "back": "Sich lassen plus Infinitiv drückt Möglichkeit aus: Das lässt sich belegen."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "Passiversatzform mit sein zu",
+  "back": "Sein plus zu plus Infinitiv drückt Möglichkeit oder Notwendigkeit aus: Das ist zu prüfen."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "Subjektiver Gebrauch von wollen",
+  "back": "Wollen plus Infinitiv Perfekt gibt eine Behauptung des Subjekts wieder, an der der Sprecher zweifelt."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "Subjektiver Gebrauch von dürfte",
+  "back": "Dürfte plus Infinitiv drückt eine begründete Vermutung aus, z. B. Das dürfte stimmen."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "Einleitung einer wissenschaftlichen Arbeit",
+  "back": "Führt zum Thema hin, nennt Forschungsfrage, Ziel und Aufbau der Arbeit."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "Methodenteil",
+  "back": "Beschreibt, wie Daten erhoben und ausgewertet wurden, damit andere das Vorgehen nachvollziehen können."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "Fazit",
+  "back": "Fasst die Ergebnisse zusammen, beantwortet die Forschungsfrage und gibt oft einen Ausblick."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "Forschungsfrage",
+  "back": "Die zentrale Frage, die eine Arbeit beantworten will und die Gliederung und Methode bestimmt."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "Variable",
+  "back": "Ein Merkmal, das verschiedene Werte annehmen kann und in einer Studie erhoben wird."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "Qualitative und quantitative Methoden",
+  "back": "Qualitativ: Deutung von Texten oder Aussagen. Quantitativ: Messung und statistische Auswertung."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "Literaturverzeichnis",
+  "back": "Alphabetische Liste aller zitierten Quellen mit vollständigen Angaben am Ende der Arbeit."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "Eidesstattliche Erklärung",
+  "back": "Versicherung, dass die Arbeit selbstständig und ohne unerlaubte Hilfsmittel entstanden ist."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "Kurzbeleg",
+  "back": "Knappe Quellenangabe im Text mit Nachnamen, Jahr und Seite, z. B. (Müller 2019: 45)."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "Aufgrund und trotz",
+  "back": "Beide Präpositionen verlangen den Genitiv: aufgrund der Zahlen, trotz der Mängel."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "Akademisches Register",
+  "back": "Sachlicher, präziser Stil ohne Umgangssprache, mit Fachbegriffen und unpersönlichen Wendungen."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "Operationalisierung",
+  "back": "Festlegung, wie ein abstrakter Begriff in einer Studie messbar gemacht wird."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "Gliederung einer Seminararbeit",
+  "back": "Einleitung, Hauptteil mit Methode und Ergebnissen, Fazit und Verzeichnisse."
+ },
+ {
+  "domain": "wissenschaftssprache",
+  "front": "Wodurch ersetzt man das unpersönliche „man“ im Fachtext?",
+  "back": "Statt man schreibt man oft das Passiv oder Es wird davon ausgegangen, dass ..."
+ },
+ {
+  "domain": "nominalstil",
+  "front": "Was ist Nominalstil?",
+  "back": "Ein Schreibstil, der Handlungen und Vorgänge mit Nomen und Präpositionalgruppen statt mit Verben und Nebensätzen ausdrückt. Er ist typisch für Wissenschafts- und Amtssprache."
+ },
+ {
+  "domain": "nominalstil",
+  "front": "Was ist Verbalstil?",
+  "back": "Ein Stil, der Vorgänge mit Verben und Nebensätzen ausdrückt. Er wirkt lebendiger und leichter verständlich als der Nominalstil."
+ },
+ {
+  "domain": "nominalstil",
+  "front": "Welche Präposition steht für „weil“ im Nominalstil?",
+  "back": "Wegen, aufgrund, infolge oder angesichts, jeweils mit Genitiv."
+ },
+ {
+  "domain": "nominalstil",
+  "front": "Welche Präposition steht für „obwohl“?",
+  "back": "Trotz oder ungeachtet, jeweils mit Genitiv. Beispiel: Trotz der Kritik blieb er bei seinem Plan."
+ },
+ {
+  "domain": "nominalstil",
+  "front": "Welche Präposition ersetzt „nachdem“?",
+  "back": "Nach mit Dativ, bei Gleichzeitigkeit auch „bei“ oder „während“. Beispiel: Nach der Prüfung ging sie nach Hause."
+ },
+ {
+  "domain": "nominalstil",
+  "front": "Welche Präposition ersetzt „damit“ oder „um ... zu“?",
+  "back": "Zu, zur oder zwecks. Beispiel: Zur Verbesserung der Lehre wurde ein Gremium gegründet."
+ },
+ {
+  "domain": "nominalstil",
+  "front": "Welche Präposition ersetzt „indem“?",
+  "back": "Durch mit Akkusativ. Beispiel: Durch die Digitalisierung der Verwaltung sinken die Kosten."
+ },
+ {
+  "domain": "nominalstil",
+  "front": "Welche Präposition ersetzt „falls“ oder „wenn“?",
+  "back": "Bei, im Falle von oder im Fall mit Genitiv. Beispiel: Im Krankheitsfall ist ein Attest vorzulegen."
+ },
+ {
+  "domain": "nominalstil",
+  "front": "Was ist ein Funktionsverbgefüge?",
+  "back": "Eine feste Verbindung aus Nomen und Funktionsverb, bei der das Nomen die Bedeutung trägt. Beispiel: eine Entscheidung treffen statt entscheiden."
+ },
+ {
+  "domain": "nominalstil",
+  "front": "Funktionsverbgefüge für „entscheiden“",
+  "back": "Eine Entscheidung treffen."
+ },
+ {
+  "domain": "nominalstil",
+  "front": "Funktionsverbgefüge für „berücksichtigen“",
+  "back": "In Betracht ziehen oder Berücksichtigung finden."
+ },
+ {
+  "domain": "nominalstil",
+  "front": "Funktionsverbgefüge für „anwenden“",
+  "back": "Zur Anwendung bringen (aktiv) oder zur Anwendung kommen (passivisch)."
+ },
+ {
+  "domain": "nominalstil",
+  "front": "Funktionsverbgefüge für „zeigen, beweisen“",
+  "back": "Unter Beweis stellen."
+ },
+ {
+  "domain": "nominalstil",
+  "front": "Funktionsverbgefüge für „bezweifeln“",
+  "back": "In Frage stellen (auch infrage stellen)."
+ },
+ {
+  "domain": "nominalstil",
+  "front": "Funktionsverbgefüge für „bereitstellen“",
+  "back": "Zur Verfügung stellen. Passivisch: zur Verfügung stehen."
+ },
+ {
+  "domain": "nominalstil",
+  "front": "Welches Genus haben Nomen auf „-ung“?",
+  "back": "Sie sind feminin: die Prüfung, die Bewertung, die Entwicklung."
+ },
+ {
+  "domain": "nominalstil",
+  "front": "Welches Genus haben Nomen auf „-keit“ und „-heit“?",
+  "back": "Sie sind feminin: die Möglichkeit, die Wahrscheinlichkeit, die Gesundheit."
+ },
+ {
+  "domain": "nominalstil",
+  "front": "Welches Genus haben Nomen auf „-tion“ und „-tät“?",
+  "back": "Sie sind feminin: die Organisation, die Qualität."
+ },
+ {
+  "domain": "nominalstil",
+  "front": "Wie wird aus „verändern“ ein Nomen?",
+  "back": "Mit der Endung „-ung“: die Veränderung."
+ },
+ {
+  "domain": "nominalstil",
+  "front": "Wie wird aus „wahrscheinlich“ ein Nomen?",
+  "back": "Mit „-keit“: die Wahrscheinlichkeit."
+ },
+ {
+  "domain": "nominalstil",
+  "front": "Wie wird aus „verfügbar“ ein Nomen?",
+  "back": "Mit „-keit“: die Verfügbarkeit."
+ },
+ {
+  "domain": "nominalstil",
+  "front": "Wie verändert sich das Subjekt bei der Nominalisierung?",
+  "back": "Es wird zum Genitivattribut oder zur Präpositionalgruppe mit „von“ oder „durch“. Beispiel: die Prüfung durch die Kommission."
+ },
+ {
+  "domain": "nominalstil",
+  "front": "Wie verändert sich das Akkusativobjekt bei der Nominalisierung?",
+  "back": "Es wird zum Genitivattribut. Beispiel: Man prüft den Antrag → die Prüfung des Antrags."
+ },
+ {
+  "domain": "nominalstil",
+  "front": "Was ist ein Partizipialattribut?",
+  "back": "Ein Partizip vor einem Nomen, das einen Relativsatz ersetzt. Beispiel: die veröffentlichte Studie statt die Studie, die veröffentlicht wurde."
+ },
+ {
+  "domain": "nominalstil",
+  "front": "Wann nutzt man das Partizip I als Attribut?",
+  "back": "Bei aktiven, gleichzeitigen Vorgängen. Beispiel: die steigenden Mieten."
+ },
+ {
+  "domain": "nominalstil",
+  "front": "Wann nutzt man das Partizip II als Attribut?",
+  "back": "Bei passivischen oder abgeschlossenen Vorgängen. Beispiel: die geprüfte Arbeit."
+ },
+ {
+  "domain": "nominalstil",
+  "front": "Was ist ein Gerundivum?",
+  "back": "„Zu“ plus Partizip I vor dem Nomen, mit passivischer Bedeutung und Möglichkeit oder Notwendigkeit. Beispiel: die zu lösende Aufgabe."
+ },
+ {
+  "domain": "nominalstil",
+  "front": "Was ist ein erweitertes Partizipialattribut?",
+  "back": "Ein Partizip mit eigenen Ergänzungen, das vor dem Nomen steht. Beispiel: die von den Fachschaften organisierte Veranstaltung."
+ },
+ {
+  "domain": "nominalstil",
+  "front": "Welche Präpositionen regieren den Genitiv in der Schriftsprache?",
+  "back": "Zum Beispiel wegen, trotz, während, aufgrund, infolge, angesichts, anhand, mithilfe, innerhalb, außerhalb, hinsichtlich, seitens und zwecks."
+ },
+ {
+  "domain": "nominalstil",
+  "front": "Welche Präpositionen regieren den Dativ im formellen Stil?",
+  "back": "Zum Beispiel gemäß, entgegen, entsprechend, laut (auch Genitiv), nebst und samt."
+ },
+ {
+  "domain": "nominalstil",
+  "front": "Was bedeutet „anhand“?",
+  "back": "Mithilfe von etwas als Grundlage, mit Genitiv oder „von“. Beispiel: Anhand der Daten lässt sich ein Trend zeigen."
+ },
+ {
+  "domain": "nominalstil",
+  "front": "Was bedeutet „hinsichtlich“?",
+  "back": "In Bezug auf ein Thema, mit Genitiv. Beispiel: Hinsichtlich der Kosten gibt es noch Fragen."
+ },
+ {
+  "domain": "nominalstil",
+  "front": "Was bedeutet „seitens“?",
+  "back": "Von Seiten einer Person oder Institution, mit Genitiv. Beispiel: Seitens der Hochschule gibt es keine Einwände."
+ },
+ {
+  "domain": "nominalstil",
+  "front": "Was bedeutet „mangels“?",
+  "back": "Weil etwas fehlt, mit Genitiv. Beispiel: Mangels Interesse fiel der Kurs aus."
+ },
+ {
+  "domain": "nominalstil",
+  "front": "Was bedeutet „dank“?",
+  "back": "Eine positive Ursache, mit Genitiv oder Dativ. Beispiel: Dank der Förderung konnte das Projekt starten."
+ },
+ {
+  "domain": "nominalstil",
+  "front": "Was bedeutet „binnen“?",
+  "back": "Innerhalb eines Zeitraums. Beispiel: Binnen zwei Wochen ist Widerspruch einzulegen."
+ },
+ {
+  "domain": "nominalstil",
+  "front": "Wie schreibt man „aufgrund“?",
+  "back": "Als Präposition zusammen und mit Genitiv: aufgrund der Nachfrage. Vor Nomen ohne Artikel: aufgrund von Kosten."
+ },
+ {
+  "domain": "nominalstil",
+  "front": "Welche Gefahr bergen Genitivketten?",
+  "back": "Sie machen Sätze schwer lesbar. Lösung: Komposita oder Präpositionen verwenden."
+ },
+ {
+  "domain": "nominalstil",
+  "front": "Wie vermeidet man eine Genitivkette?",
+  "back": "Mit Kompositum und Präposition. Beispiel: die Qualität der Lehre der Fakultät → die Lehrqualität an der Fakultät."
+ },
+ {
+  "domain": "nominalstil",
+  "front": "Was ist ein Leerverb in Nominalkonstruktionen?",
+  "back": "Ein Verb wie „erfolgen“ oder „vornehmen“, das wenig Bedeutung trägt. Beispiel: Die Prüfung erfolgt im Mai."
+ },
+ {
+  "domain": "nominalstil",
+  "front": "Welche Verben drücken Kausalität im Nominalstil aus?",
+  "back": "Zum Beispiel führen zu, bewirken, zur Folge haben, sich ergeben aus und beruhen auf."
+ },
+ {
+  "domain": "nominalstil",
+  "front": "Wie bildet man Passiv-Ersatzformen?",
+  "back": "Mit „sich lassen“ + Infinitiv (lässt sich lösen), „sein“ + zu + Infinitiv (ist zu beachten) oder -bar (lösbar)."
+ },
+ {
+  "domain": "nominalstil",
+  "front": "Wie wird „Er untersucht die Proben.“ nominalisiert?",
+  "back": "Die Untersuchung der Proben durch ihn."
+ },
+ {
+  "domain": "nominalstil",
+  "front": "Wann ist der Nominalstil sinnvoll?",
+  "back": "In Wissenschafts-, Verwaltungs- und Fachtexten, wenn Information dicht und sachlich dargestellt werden soll."
+ },
+ {
+  "domain": "nominalstil",
+  "front": "Was ist der Unterschied zwischen „wegen“ und „trotz“?",
+  "back": "Wegen nennt einen Grund, trotz einen Gegensatz zur Erwartung. Beide stehen in der Schriftsprache mit Genitiv."
+ },
+ {
+  "domain": "konnektoren",
+  "front": "Was ist ein Konnektor?",
+  "back": "Ein Wort, das Sätze oder Satzteile logisch verbindet, zum Beispiel weil, obwohl, deshalb oder aber."
+ },
+ {
+  "domain": "konnektoren",
+  "front": "Welche Gruppen von Konnektoren unterscheidet man nach der Wortstellung?",
+  "back": "Koordinierende Konjunktionen (Position null: und, aber, denn), Adverbkonnektoren (Position eins, Verb an Position zwei: deshalb, trotzdem) und Subjunktionen (Verb am Ende: weil, obwohl)."
+ },
+ {
+  "domain": "konnektoren",
+  "front": "Wo steht das Verb nach 'weil', 'obwohl' und 'dass'?",
+  "back": "Am Ende des Nebensatzes."
+ },
+ {
+  "domain": "konnektoren",
+  "front": "Wo steht das Verb nach 'deshalb', 'trotzdem' und 'außerdem'?",
+  "back": "An Position zwei, direkt nach dem Konnektor auf Position eins."
+ },
+ {
+  "domain": "konnektoren",
+  "front": "Welche Konjunktionen stehen auf Position null?",
+  "back": "Aber, denn, und, oder, sondern: Sie verändern die Wortstellung des folgenden Hauptsatzes nicht."
+ },
+ {
+  "domain": "konnektoren",
+  "front": "Konzessive Konnektoren: Beispiele?",
+  "back": "Obwohl, obgleich, trotzdem, dennoch, gleichwohl, nichtsdestoweniger, zwar ... aber."
+ },
+ {
+  "domain": "konnektoren",
+  "front": "Kausale Konnektoren: Beispiele?",
+  "back": "Weil, da, denn, nämlich, zumal, deshalb, deswegen, daher."
+ },
+ {
+  "domain": "konnektoren",
+  "front": "Finale Konnektoren: Beispiele?",
+  "back": "Damit (Nebensatz mit eigenem Subjekt), um ... zu (gleiches Subjekt)."
+ },
+ {
+  "domain": "konnektoren",
+  "front": "Konsekutive Konnektoren: Beispiele?",
+  "back": "Sodass, so ... dass, folglich, infolgedessen, daher, somit."
+ },
+ {
+  "domain": "konnektoren",
+  "front": "Konditionale Konnektoren: Beispiele?",
+  "back": "Wenn, falls, sofern, es sei denn, andernfalls, ansonsten, sonst."
+ },
+ {
+  "domain": "konnektoren",
+  "front": "Adversative Konnektoren: Beispiele?",
+  "back": "Aber, jedoch, hingegen, dagegen, während, wohingegen, andererseits."
+ },
+ {
+  "domain": "konnektoren",
+  "front": "Modale Konnektoren: Beispiele?",
+  "back": "Indem, dadurch dass, ohne dass, ohne ... zu, als ob."
+ },
+ {
+  "domain": "konnektoren",
+  "front": "Temporale Konnektoren: Beispiele?",
+  "back": "Als, wenn, nachdem, bevor, ehe, während, solange, sobald, seit, seitdem, bis."
+ },
+ {
+  "domain": "konnektoren",
+  "front": "Unterschied 'damit' und 'um ... zu'?",
+  "back": "Damit steht bei verschiedenen Subjekten, um ... zu bei gleichem Subjekt."
+ },
+ {
+  "domain": "konnektoren",
+  "front": "Unterschied 'als' und 'wenn' in der Vergangenheit?",
+  "back": "Als für ein einmaliges Ereignis, wenn für wiederholte Ereignisse."
+ },
+ {
+  "domain": "konnektoren",
+  "front": "Wie funktioniert 'je ... desto'?",
+  "back": "Zwei Komparative drücken einen proportionalen Zusammenhang aus: Je länger, desto besser."
+ },
+ {
+  "domain": "konnektoren",
+  "front": "Bedeutung von 'weder ... noch'?",
+  "back": "Doppelte Verneinung: Beide Elemente treffen nicht zu."
+ },
+ {
+  "domain": "konnektoren",
+  "front": "Bedeutung von 'sowohl ... als auch'?",
+  "back": "Beide Elemente treffen zu; das Verb steht im Plural."
+ },
+ {
+  "domain": "konnektoren",
+  "front": "Bedeutung von 'entweder ... oder'?",
+  "back": "Es gilt nur eine von zwei Möglichkeiten."
+ },
+ {
+  "domain": "konnektoren",
+  "front": "Bedeutung von 'nicht nur ... sondern auch'?",
+  "back": "Zwei Aspekte werden verbunden und der zweite wird betont."
+ },
+ {
+  "domain": "konnektoren",
+  "front": "Funktion von 'zwar ... aber'?",
+  "back": "Man räumt etwas ein und setzt einen Gegenpunkt."
+ },
+ {
+  "domain": "konnektoren",
+  "front": "Bedeutung von 'zumal'?",
+  "back": "Vor allem deshalb, weil: ein zusätzlicher, besonders wichtiger Grund."
+ },
+ {
+  "domain": "konnektoren",
+  "front": "Bedeutung von 'geschweige denn'?",
+  "back": "Erst recht nicht: Eine Verneinung wird gesteigert."
+ },
+ {
+  "domain": "konnektoren",
+  "front": "Was bedeutet 'es sei denn'?",
+  "back": "Eine Ausnahme zur Hauptaussage, wie: außer wenn."
+ },
+ {
+  "domain": "konnektoren",
+  "front": "Funktion von 'nämlich'?",
+  "back": "Es nennt im zweiten Satz die Begründung für den ersten."
+ },
+ {
+  "domain": "konnektoren",
+  "front": "Was drückt 'stattdessen' aus?",
+  "back": "Eine Alternative zur erwarteten Handlung."
+ },
+ {
+  "domain": "konnektoren",
+  "front": "Welche Funktion hat 'währenddessen'?",
+  "back": "Es drückt Gleichzeitigkeit zweier Handlungen aus."
+ },
+ {
+  "domain": "konnektoren",
+  "front": "Was bedeutet 'hingegen'?",
+  "back": "Es stellt zwei Sachverhalte als Gegensatz gegenüber."
+ },
+ {
+  "domain": "konnektoren",
+  "front": "Welches Wort kennzeichnet eine Folge im Satzverbund?",
+  "back": "Folglich, infolgedessen, somit, daher, deshalb."
+ },
+ {
+  "domain": "konnektoren",
+  "front": "Wie bildet man einen irrealen Bedingungssatz ohne 'wenn'?",
+  "back": "Das Verb steht an erster Stelle, zum Beispiel: Hätte sie gewusst, hätte sie sich angemeldet."
+ },
+ {
+  "domain": "konnektoren",
+  "front": "Welche Präposition entspricht 'weil' im Nominalstil?",
+  "back": "Wegen, aufgrund, infolge (mit Genitiv) oder dank (positiv)."
+ },
+ {
+  "domain": "konnektoren",
+  "front": "Welche Präposition entspricht 'obwohl'?",
+  "back": "Trotz, mit Genitiv: trotz des starken Regens."
+ },
+ {
+  "domain": "konnektoren",
+  "front": "Welche Verbindung steht bei 'sich beschweren'?",
+  "back": "Sich beschweren über: Pronominaladverb darüber."
+ },
+ {
+  "domain": "konnektoren",
+  "front": "Welche Verbindung steht bei 'warten'?",
+  "back": "Warten auf: Pronominaladverb darauf."
+ },
+ {
+  "domain": "konnektoren",
+  "front": "Was ist ein Ersatzinfinitiv?",
+  "back": "Bei Modalverben im Perfekt steht der Infinitiv statt des Partizips: Er hat kommen müssen."
+ },
+ {
+  "domain": "konnektoren",
+  "front": "Wie steht das Hilfsverb im Nebensatz mit Ersatzinfinitiv?",
+  "back": "Es steht vor den beiden Infinitiven: ..., weil er den Antrag nicht hat stellen können."
+ },
+ {
+  "domain": "konnektoren",
+  "front": "Wie leitet man einen indirekten Fragesatz ein?",
+  "back": "Mit ob (ja/nein-Frage) oder mit einem Fragewort wie inwiefern, warum, wie."
+ },
+ {
+  "domain": "konnektoren",
+  "front": "Wann steht 'dass', wann 'ob'?",
+  "back": "Dass nach gesicherten Aussagen, ob nach offenen Fragen oder Zweifeln."
+ },
+ {
+  "domain": "konnektoren",
+  "front": "Mittel der Textverknüpfung außer Konnektoren?",
+  "back": "Pronomen, Pronominaladverbien, Synonyme, Oberbegriffe und Wiederholung von Schlüsselwörtern."
+ },
+ {
+  "domain": "konnektoren",
+  "front": "Was ist eine Wiederaufnahme?",
+  "back": "Ein Begriff wird im Folgesatz durch ein Pronomen, Synonym oder Oberbegriff wieder aufgegriffen."
+ },
+ {
+  "domain": "konnektoren",
+  "front": "Was bezeichnet 'Position null'?",
+  "back": "Die Stelle vor dem ersten Satzglied: Konjunktionen wie und, aber, denn stehen hier."
+ },
+ {
+  "domain": "konnektoren",
+  "front": "Welche Konnektoren passen zu gehobener Schriftsprache?",
+  "back": "Infolgedessen, nichtsdestoweniger, mithin, demzufolge, indessen."
+ },
+ {
+  "domain": "konnektoren",
+  "front": "Welche Konnektoren sind eher gesprochene Sprache?",
+  "back": "Weil mit Hauptsatzstellung, drum, halt und eben als Füllwörter."
+ },
+ {
+  "domain": "konnektoren",
+  "front": "Wie fügt man ein Beispiel ein?",
+  "back": "Mit zum Beispiel, beispielsweise, etwa, so oder nämlich in Aufzählungen."
+ },
+ {
+  "domain": "konnektoren",
+  "front": "Wie schließt man eine Aufzählung ab?",
+  "back": "Mit schließlich, zuletzt, abschließend oder zum Schluss."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Immatrikulation",
+  "back": "Die offizielle Einschreibung an einer Hochschule, mit der man Studierender wird."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Exmatrikulation",
+  "back": "Die Löschung aus der Hochschule, etwa nach Abschluss, Abbruch oder Ausschluss."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Rückmeldung",
+  "back": "Die fristgerechte Bestätigung für das nächste Semester, meist durch Zahlung des Semesterbeitrags."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Beurlaubung",
+  "back": "Die zeitweilige Unterbrechung des Studiums auf Antrag, etwa wegen Krankheit oder Auslandsaufenthalt."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Regelstudienzeit",
+  "back": "Die in der Studienordnung vorgesehene Anzahl an Semestern bis zum Abschluss."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "ECTS-Punkt",
+  "back": "Eine Einheit für den Arbeitsaufwand in europäischen Studiengängen, etwa 25 bis 30 Stunden pro Punkt."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Modulhandbuch",
+  "back": "Dokument, das Inhalte, Ziele, Umfang und Prüfungsformen aller Module eines Studiengangs beschreibt."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Prüfungsordnung",
+  "back": "Rechtliche Regelung zu Prüfungen, Fristen, Wiederholungen und Noten in einem Studiengang."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Prüfungsausschuss",
+  "back": "Gremium, das über Anerkennung, Fristen, Nachteilsausgleich und Täuschungsfälle entscheidet."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Dekan",
+  "back": "Leiter einer Fakultät, der sie nach innen und außen vertritt."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Rektor oder Präsident",
+  "back": "Leiter der Hochschule, der sie nach außen vertritt."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Kanzler",
+  "back": "Leiter der Verwaltung einer Hochschule."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Lehrstuhl",
+  "back": "Professur mit zugehörigem Fachgebiet, Mitarbeitern und Mitteln."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Habilitation",
+  "back": "Qualifikation nach der Promotion, die zur selbstständigen Lehre an Universitäten befähigt."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Promotion",
+  "back": "Verfahren zum Erwerb des Doktorgrades durch eine eigenständige wissenschaftliche Arbeit."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Dissertation",
+  "back": "Wissenschaftliche Arbeit, die Voraussetzung für den Doktorgrad ist."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Exposé",
+  "back": "Kurze Skizze eines Forschungsvorhabens mit Thema, Fragestellung und Methode."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Gutachten",
+  "back": "Fachliche Beurteilung einer Arbeit durch eine Prüferin oder einen Prüfer."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Hausarbeit",
+  "back": "Schriftliche Arbeit zu einem Thema, die zu Hause über längere Zeit angefertigt wird."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Referat",
+  "back": "Mündlicher Vortrag zu einem Thema innerhalb eines Seminars."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Handout",
+  "back": "Kurze schriftliche Unterlage zu einem Referat mit zentralen Punkten und Quellen."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Tutorium",
+  "back": "Begleitende Übung, die meist von fortgeschrittenen Studierenden geleitet wird."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Proseminar",
+  "back": "Einführendes Seminar für Studierende in den ersten Semestern."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Kolloquium",
+  "back": "Wissenschaftliches Gespräch, in dem Arbeiten vorgestellt und diskutiert werden."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Vorlesungsfreie Zeit",
+  "back": "Zeitraum zwischen den Semestern ohne reguläre Lehrveranstaltungen."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Akademisches Viertel (c.t.)",
+  "back": "Beginn einer Veranstaltung eine Viertelstunde nach der angegebenen Zeit."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "s.t. in der Uhrzeitangabe",
+  "back": "Sine tempore: Die Veranstaltung beginnt pünktlich zur genannten Zeit."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Hörsaal",
+  "back": "Großer Raum für Vorlesungen mit ansteigenden Sitzreihen."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Skript",
+  "back": "Schriftliche Zusammenfassung des Vorlesungsstoffs."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Handapparat",
+  "back": "Von Lehrenden zusammengestellte Bücher zu einem Seminar, die gemeinsam genutzt werden."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Fernleihe",
+  "back": "Bestellung von Büchern aus einer anderen Bibliothek, wenn sie im eigenen Haus fehlen."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Studienordnung",
+  "back": "Regelwerk einer Hochschule für einen Studiengang, das Ziele, Aufbau, Module und Prüfungen festlegt."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Vorlesungsverzeichnis",
+  "back": "Verzeichnis aller Lehrveranstaltungen eines Semesters mit Terminen, Räumen und Lehrenden."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Beleg",
+  "back": "Genaue Quellenangabe für ein Zitat oder einen übernommenen Gedanken."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Studierendenwerk",
+  "back": "Einrichtung für Wohnen, Essen, BAföG und soziale Beratung von Studierenden."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Fachschaft",
+  "back": "Vertretung der Studierenden eines Fachs, die Orientierungsveranstaltungen und Beratung anbietet."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Studierendenparlament",
+  "back": "Gewähltes Gremium der Studierendenschaft."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "AStA",
+  "back": "Allgemeiner Studierendenausschuss, ausführendes Organ der Studierendenschaft."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Semesterbeitrag",
+  "back": "Gebühr pro Semester für Verwaltung, Studierendenwerk und oft das Semesterticket."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Semesterticket",
+  "back": "Fahrkarte für den Nahverkehr, die über den Semesterbeitrag finanziert wird."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "BAföG",
+  "back": "Staatliche Ausbildungsförderung, zur Hälfte Zuschuss, zur Hälfte zinsloses Darlehen."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Stipendium",
+  "back": "Finanzielle Förderung für Studierende, die meist nicht zurückgezahlt werden muss."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Studienkolleg",
+  "back": "Einrichtung zur Vorbereitung ausländischer Bewerber auf ein Fachstudium in Deutschland."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Feststellungsprüfung",
+  "back": "Prüfung am Studienkolleg, die zum Fachstudium berechtigt."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Hochschulzugangsberechtigung",
+  "back": "Nachweis der Studierfähigkeit, zum Beispiel Abitur."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Numerus clausus",
+  "back": "Zulassungsbeschränkung bei mehr Bewerbern als Studienplätzen."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Nachteilsausgleich",
+  "back": "Anpassung von Prüfungsbedingungen für Studierende mit dauerhaften Beeinträchtigungen."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Wahlpflichtfach",
+  "back": "Fach, das aus einem festgelegten Angebot gewählt werden muss."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Gasthörer",
+  "back": "Person, die Veranstaltungen ohne reguläre Einschreibung besucht."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Absolvent",
+  "back": "Person, die ein Studium erfolgreich abgeschlossen hat."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Kommilitone",
+  "back": "Mitstudierender an derselben Hochschule."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Hiwi",
+  "back": "Studentische Hilfskraft, abgeleitet von Hilfswissenschaftler."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Wissenschaftlicher Mitarbeiter",
+  "back": "Person, die an einem Lehrstuhl forscht und lehrt, oft während der Promotion."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Akademisches Auslandsamt",
+  "back": "Stelle, die zu Auslandsstudium und Austauschprogrammen berät und Aufenthalte organisiert."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Immatrikulationsbescheinigung",
+  "back": "Nachweis, dass man an einer Hochschule eingeschrieben ist."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Studienbuch",
+  "back": "Nachweis der belegten Veranstaltungen und erbrachten Leistungen."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Leistungsnachweis",
+  "back": "Beleg über eine erbrachte Studienleistung, zum Beispiel eine bestandene Klausur oder Hausarbeit."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Überbelegt",
+  "back": "Mehr Anmeldungen als Plätze, oft mit Warteliste."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Fachwechsel",
+  "back": "Wechsel zu einem anderen Studienfach, meist zu Semesterbeginn."
+ },
+ {
+  "domain": "wortschatz_hochschule",
+  "front": "Präsenzveranstaltung",
+  "back": "Veranstaltung, die vor Ort stattfindet, im Gegensatz zu einer Online-Veranstaltung."
+ },
+ {
+  "domain": "schriftlicher_ausdruck",
+  "front": "Anrede bei unbekanntem Empfänger",
+  "back": "Sehr geehrte Damen und Herren,"
+ },
+ {
+  "domain": "schriftlicher_ausdruck",
+  "front": "Formelle Grußformel",
+  "back": "Mit freundlichen Grüßen"
+ },
+ {
+  "domain": "schriftlicher_ausdruck",
+  "front": "Wie wirkt ein guter Betreff?",
+  "back": "Er ist knapp, präzise und nennt Anliegen und Gegenstand, zum Beispiel: Antrag auf Verlängerung der Abgabefrist."
+ },
+ {
+  "domain": "schriftlicher_ausdruck",
+  "front": "Welche Funktion hat die Einleitung einer Stellungnahme?",
+  "back": "Sie nennt Textbezug und Thema und führt zur eigenen Position hin."
+ },
+ {
+  "domain": "schriftlicher_ausdruck",
+  "front": "In welchem Tempus steht eine Zusammenfassung?",
+  "back": "Im Präsens. Vorzeitiges steht im Perfekt."
+ },
+ {
+  "domain": "schriftlicher_ausdruck",
+  "front": "Was gehört nicht in eine Zusammenfassung?",
+  "back": "Die eigene Meinung und Bewertung."
+ },
+ {
+  "domain": "schriftlicher_ausdruck",
+  "front": "Wann nutzt man Konjunktiv I?",
+  "back": "In der indirekten Rede, um Aussagen anderer wiederzugeben. Beispiel: Der Autor betont, er halte den Plan für unrealistisch."
+ },
+ {
+  "domain": "schriftlicher_ausdruck",
+  "front": "Was tut man, wenn Konjunktiv I und Indikativ gleich lauten?",
+  "back": "Man weicht auf den Konjunktiv II aus. Beispiel: sie haben → sie hätten."
+ },
+ {
+  "domain": "schriftlicher_ausdruck",
+  "front": "Redemittel für teilweise Zustimmung",
+  "back": "Dem kann ich in Teilen zustimmen, allerdings ..."
+ },
+ {
+  "domain": "schriftlicher_ausdruck",
+  "front": "Redemittel für ein Gegenargument",
+  "back": "Dem lässt sich entgegenhalten, dass ..."
+ },
+ {
+  "domain": "schriftlicher_ausdruck",
+  "front": "Redemittel für eine begründete Annahme",
+  "back": "Es ist davon auszugehen, dass ..."
+ },
+ {
+  "domain": "schriftlicher_ausdruck",
+  "front": "Redemittel für eine höfliche Bitte",
+  "back": "Ich würde Sie bitten, ... oder Könnten Sie bitte ..."
+ },
+ {
+  "domain": "schriftlicher_ausdruck",
+  "front": "Redemittel für die eigene Meinung",
+  "back": "Meiner Einschätzung nach ... oder Aus meiner Sicht ..."
+ },
+ {
+  "domain": "schriftlicher_ausdruck",
+  "front": "Redemittel für ein Beispiel",
+  "back": "Dies lässt sich am Beispiel von ... veranschaulichen."
+ },
+ {
+  "domain": "schriftlicher_ausdruck",
+  "front": "Redemittel für den Schluss",
+  "back": "Zusammenfassend lässt sich festhalten, dass ... oder Abschließend ist festzuhalten, dass ..."
+ },
+ {
+  "domain": "schriftlicher_ausdruck",
+  "front": "Redemittel für Textbezug",
+  "back": "Im vorliegenden Text geht es um ... oder Der Autor weist auf ... hin."
+ },
+ {
+  "domain": "schriftlicher_ausdruck",
+  "front": "Konnektor für Einschränkung",
+  "back": "Allerdings, jedoch, dennoch."
+ },
+ {
+  "domain": "schriftlicher_ausdruck",
+  "front": "Konnektor für Addition",
+  "back": "Außerdem, darüber hinaus, ferner."
+ },
+ {
+  "domain": "schriftlicher_ausdruck",
+  "front": "Konnektor für Kontrast",
+  "back": "Im Gegensatz dazu, hingegen, demgegenüber."
+ },
+ {
+  "domain": "schriftlicher_ausdruck",
+  "front": "Konnektorenpaar zur Abwägung",
+  "back": "Einerseits ... andererseits."
+ },
+ {
+  "domain": "schriftlicher_ausdruck",
+  "front": "Was ist eine Konzession?",
+  "back": "Man räumt einen Punkt ein und stellt ihm ein stärkeres Argument gegenüber. Beispiel: zwar ..., aber ..."
+ },
+ {
+  "domain": "schriftlicher_ausdruck",
+  "front": "Was ist ein Leserbrief?",
+  "back": "Ein Text, der auf einen konkreten Zeitungs- oder Zeitschriftenartikel reagiert und eine begründete Meinung äußert."
+ },
+ {
+  "domain": "schriftlicher_ausdruck",
+  "front": "Was ist ein Kommentar?",
+  "back": "Eine pointierte, begründete Bewertung eines Themas mit klarer Position."
+ },
+ {
+  "domain": "schriftlicher_ausdruck",
+  "front": "Was gehört in ein Motivationsschreiben?",
+  "back": "Studienziele, bisherige Leistungen, Motive und Eignung für das Angebot."
+ },
+ {
+  "domain": "schriftlicher_ausdruck",
+  "front": "Welche Bewertungskriterien gelten typischerweise für den Schriftlichen Ausdruck?",
+  "back": "Aufgabenerfüllung, Textaufbau und Kohärenz, Ausdruck sowie sprachliche Korrektheit."
+ },
+ {
+  "domain": "schriftlicher_ausdruck",
+  "front": "Was ist Kohärenz?",
+  "back": "Der inhaltlich logische Zusammenhang eines Textes, hergestellt durch Konnektoren und Verweise."
+ },
+ {
+  "domain": "schriftlicher_ausdruck",
+  "front": "Was ist Register?",
+  "back": "Die Stilebene eines Textes, etwa formell, neutral oder umgangssprachlich."
+ },
+ {
+  "domain": "schriftlicher_ausdruck",
+  "front": "Wie vermeidet man umgangssprachliche Wendungen?",
+  "back": "Durch neutrale, genaue Formulierungen und den Verzicht auf Kontraktionen und Idiome."
+ },
+ {
+  "domain": "schriftlicher_ausdruck",
+  "front": "Wie geht man mit Zahlen in einer Zusammenfassung um?",
+  "back": "Man rundet oder umschreibt sie. Beispiel: 33 Prozent → etwa jeder Dritte."
+ },
+ {
+  "domain": "schriftlicher_ausdruck",
+  "front": "Wie ordnet man Argumente an?",
+  "back": "Meist vom schwächeren zum stärkeren Argument, mit Überleitungen."
+ },
+ {
+  "domain": "schriftlicher_ausdruck",
+  "front": "Wie baut man ein Argument auf?",
+  "back": "These, Begründung und Beispiel."
+ },
+ {
+  "domain": "schriftlicher_ausdruck",
+  "front": "Zeitplan für 70 Minuten",
+  "back": "Etwa 10 Minuten planen, 45 schreiben, 10 bis 15 Minuten korrigieren."
+ },
+ {
+  "domain": "schriftlicher_ausdruck",
+  "front": "Worauf achtet man beim Korrekturlesen?",
+  "back": "Kasus, Endungen, Satzstellung, Kommas und Rechtschreibung."
+ },
+ {
+  "domain": "schriftlicher_ausdruck",
+  "front": "Wie bittet man um eine Fristverlängerung?",
+  "back": "Mit Anliegen, sachlicher Begründung, konkretem Vorschlag und höflicher Bitte."
+ },
+ {
+  "domain": "schriftlicher_ausdruck",
+  "front": "Wie spricht man einen Professor mit Titel an?",
+  "back": "Sehr geehrter Herr Prof. Dr. Name,"
+ },
+ {
+  "domain": "muendlicher_ausdruck",
+  "front": "Wie widerspricht man höflich?",
+  "back": "Das sehe ich etwas anders, denn ... oder Ich bin da anderer Meinung, weil ..."
+ },
+ {
+  "domain": "muendlicher_ausdruck",
+  "front": "Wie drückt man Teilzustimmung aus?",
+  "back": "Da stimme ich Ihnen grundsätzlich zu, allerdings ..."
+ },
+ {
+  "domain": "muendlicher_ausdruck",
+  "front": "Wie gewinnt man Zeit?",
+  "back": "Das ist eine interessante Frage, darüber muss ich kurz nachdenken."
+ },
+ {
+  "domain": "muendlicher_ausdruck",
+  "front": "Wie vergewissert man sich?",
+  "back": "Habe ich Sie richtig verstanden, dass ...?"
+ },
+ {
+  "domain": "muendlicher_ausdruck",
+  "front": "Wie unterbricht man höflich?",
+  "back": "Darf ich kurz einhaken? oder Dürfte ich an dieser Stelle etwas ergänzen?"
+ },
+ {
+  "domain": "muendlicher_ausdruck",
+  "front": "Wie bezieht man den Partner ein?",
+  "back": "Wie sehen Sie das? oder Was halten Sie davon?"
+ },
+ {
+  "domain": "muendlicher_ausdruck",
+  "front": "Wie beginnt man ein Referat?",
+  "back": "Ich möchte Ihnen heute ... vorstellen. oder Im Mittelpunkt meines Beitrags steht ..."
+ },
+ {
+  "domain": "muendlicher_ausdruck",
+  "front": "Wie kündigt man die Gliederung an?",
+  "back": "Mein Vortrag gliedert sich in drei Teile: ..."
+ },
+ {
+  "domain": "muendlicher_ausdruck",
+  "front": "Wie leitet man über?",
+  "back": "Damit komme ich zum nächsten Punkt. oder Ich wende mich nun ... zu."
+ },
+ {
+  "domain": "muendlicher_ausdruck",
+  "front": "Wie schließt man ein Referat?",
+  "back": "Abschließend möchte ich betonen, dass ... oder Zusammenfassend lässt sich sagen, ..."
+ },
+ {
+  "domain": "muendlicher_ausdruck",
+  "front": "Wie macht man einen höflichen Vorschlag?",
+  "back": "Ich würde vorschlagen, dass ... oder Wie wäre es, wenn wir ...?"
+ },
+ {
+  "domain": "muendlicher_ausdruck",
+  "front": "Wie formuliert man einen Kompromiss?",
+  "back": "Wir könnten uns darauf einigen, dass ..."
+ },
+ {
+  "domain": "muendlicher_ausdruck",
+  "front": "Wie lehnt man höflich ab?",
+  "back": "Das lässt sich leider nur schwer umsetzen, weil ..."
+ },
+ {
+  "domain": "muendlicher_ausdruck",
+  "front": "Wie bittet man um Wiederholung?",
+  "back": "Entschuldigung, könnten Sie den letzten Punkt noch einmal wiederholen?"
+ },
+ {
+  "domain": "muendlicher_ausdruck",
+  "front": "Wie korrigiert man sich selbst?",
+  "back": "Besser gesagt, ... oder Ich meine eigentlich ..."
+ },
+ {
+  "domain": "muendlicher_ausdruck",
+  "front": "Wie nimmt man Gesagtes wieder auf?",
+  "back": "Ich komme noch einmal auf Ihren Einwand zurück."
+ },
+ {
+  "domain": "muendlicher_ausdruck",
+  "front": "Wie gewichtet man Argumente?",
+  "back": "Am wichtigsten erscheint mir ... oder Entscheidend ist meiner Ansicht nach ..."
+ },
+ {
+  "domain": "muendlicher_ausdruck",
+  "front": "Wie leitet man einen Vergleich ein?",
+  "back": "Im Vergleich zu ... fällt auf, dass ..."
+ },
+ {
+  "domain": "muendlicher_ausdruck",
+  "front": "Wie benennt man einen Nachteil?",
+  "back": "Ein Nachteil besteht darin, dass ..."
+ },
+ {
+  "domain": "muendlicher_ausdruck",
+  "front": "Wie führt man ein Beispiel ein?",
+  "back": "Ein Beispiel dafür ist ... oder So zeigt sich etwa ..."
+ },
+ {
+  "domain": "muendlicher_ausdruck",
+  "front": "Wie bringt man ein Gegenargument?",
+  "back": "Dagegen spricht allerdings, dass ..."
+ },
+ {
+  "domain": "muendlicher_ausdruck",
+  "front": "Wie äußert man vorsichtig eine Meinung?",
+  "back": "Meiner Einschätzung nach ... oder Ich würde sagen, dass ..."
+ },
+ {
+  "domain": "muendlicher_ausdruck",
+  "front": "Wie räumt man etwas ein?",
+  "back": "Zwar stimmt es, dass ..., trotzdem ..."
+ },
+ {
+  "domain": "muendlicher_ausdruck",
+  "front": "Was ist Umschreiben und wann hilft es?",
+  "back": "Man erklärt einen unbekannten Begriff mit eigenen Worten; es hilft, wenn ein Fachwort fehlt."
+ },
+ {
+  "domain": "muendlicher_ausdruck",
+  "front": "Was bedeutet Interaktion in der Bewertung?",
+  "back": "Auf den Partner eingehen, Beiträge aufgreifen und das Gespräch gemeinsam gestalten."
+ },
+ {
+  "domain": "muendlicher_ausdruck",
+  "front": "Was bedeutet Aufgabenbewältigung?",
+  "back": "Alle geforderten Punkte inhaltlich passend und vollständig bearbeiten."
+ },
+ {
+  "domain": "muendlicher_ausdruck",
+  "front": "Was bedeutet Wortschatz als Kriterium?",
+  "back": "Ein breites, variables und passendes Vokabular ohne ständige Wiederholung."
+ },
+ {
+  "domain": "muendlicher_ausdruck",
+  "front": "Was gehört zur Aussprache?",
+  "back": "Laute, Wortbetonung, Satzmelodie und ein verständliches Sprechtempo."
+ },
+ {
+  "domain": "muendlicher_ausdruck",
+  "front": "Was ist ein typischer Fehler im Register?",
+  "back": "Umgangssprachliche Wörter wie krass oder mega in einem formellen Gespräch."
+ },
+ {
+  "domain": "muendlicher_ausdruck",
+  "front": "Wie bekommt man ein stockendes Gespräch in Gang?",
+  "back": "Mit einer offenen Frage, die mit Warum, Wie oder Welche beginnt."
+ },
+ {
+  "domain": "muendlicher_ausdruck",
+  "front": "Was ist eine offene Frage?",
+  "back": "Eine Frage mit Fragewort, die man nicht mit ja oder nein beantworten kann."
+ },
+ {
+  "domain": "muendlicher_ausdruck",
+  "front": "Wie weist man auf eine Folie hin?",
+  "back": "Wie Sie auf der Folie sehen, ... oder Die Grafik zeigt, dass ..."
+ },
+ {
+  "domain": "muendlicher_ausdruck",
+  "front": "Wie geht man mit einer Frage um, die man nicht beantworten kann?",
+  "back": "Man gibt die Unsicherheit zu und nennt einen nächsten Schritt: Dazu kann ich leider nichts Gesichertes sagen."
+ },
+ {
+  "domain": "muendlicher_ausdruck",
+  "front": "Wie begründet man eine Meinung im Gespräch?",
+  "back": "Mit Wörtern wie weil, denn oder aus diesem Grund und einem konkreten Beleg, zum Beispiel: Ich halte das für sinnvoll, weil sonst die Wartezeiten steigen."
+ },
+ {
+  "domain": "muendlicher_ausdruck",
+  "front": "Wie schließt man ein Gespräch in der Paarprüfung ab?",
+  "back": "Ich denke, wir haben nun die wichtigsten Aspekte besprochen und können uns einigen."
+ },
+ {
+  "domain": "studienalltag",
+  "front": "Was ist die Immatrikulation?",
+  "back": "Die offizielle Einschreibung an einer Hochschule, durch die man zur oder zum Studierenden wird."
+ },
+ {
+  "domain": "studienalltag",
+  "front": "Was ist die Rückmeldung?",
+  "back": "Die fristgerechte Erneuerung der Einschreibung für das nächste Semester, meist mit Zahlung des Semesterbeitrags."
+ },
+ {
+  "domain": "studienalltag",
+  "front": "Wofür steht ECTS?",
+  "back": "European Credit Transfer System. Ein Leistungspunkt entspricht etwa 25 bis 30 Stunden Arbeitsaufwand."
+ },
+ {
+  "domain": "studienalltag",
+  "front": "Was regelt die Prüfungsordnung?",
+  "back": "Prüfungsformen, Fristen, Wiederholungen und Anforderungen eines Studiengangs verbindlich."
+ },
+ {
+  "domain": "studienalltag",
+  "front": "Was ist ein Nachteilsausgleich?",
+  "back": "Eine Anpassung der Prüfungsbedingungen bei Beeinträchtigung, ohne die fachlichen Anforderungen zu senken."
+ },
+ {
+  "domain": "studienalltag",
+  "front": "Was ist ein Plagiat?",
+  "back": "Die Übernahme fremder Texte oder Ideen ohne Quellenangabe, bewertet als Täuschungsversuch."
+ },
+ {
+  "domain": "studienalltag",
+  "front": "Was bedeutet c. t. im Vorlesungsverzeichnis?",
+  "back": "Cum tempore: Die Veranstaltung beginnt eine Viertelstunde nach der angegebenen Zeit."
+ },
+ {
+  "domain": "studienalltag",
+  "front": "Was bedeutet s. t. im Vorlesungsverzeichnis?",
+  "back": "Sine tempore: Die Veranstaltung beginnt pünktlich zur angegebenen Zeit."
+ },
+ {
+  "domain": "studienalltag",
+  "front": "Was ist ein Tutorium?",
+  "back": "Eine begleitende Veranstaltung, meist von höheren Semestern geleitet, die den Stoff vertieft."
+ },
+ {
+  "domain": "studienalltag",
+  "front": "Was ist das Studierendenwerk?",
+  "back": "Die Einrichtung für Mensen, Wohnheime, Studienfinanzierung und Sozialberatung."
+ },
+ {
+  "domain": "studienalltag",
+  "front": "Was ist ein Learning Agreement?",
+  "back": "Eine Vereinbarung vor dem Auslandsaufenthalt über Kurse und deren spätere Anerkennung."
+ },
+ {
+  "domain": "studienalltag",
+  "front": "Was ist das Akademische Auslandsamt?",
+  "back": "Die Stelle für Beratung zu Austausch, Auslandsstudium und internationalen Studierenden."
+ },
+ {
+  "domain": "studienalltag",
+  "front": "Was ist BAföG?",
+  "back": "Eine staatliche Studienförderung, in der Regel je zur Hälfte Zuschuss und zinsloses Darlehen."
+ },
+ {
+  "domain": "studienalltag",
+  "front": "Was ist die Exmatrikulation?",
+  "back": "Die Beendigung der Einschreibung und damit des Studierendenstatus."
+ },
+ {
+  "domain": "studienalltag",
+  "front": "Was ist ein Modulhandbuch?",
+  "back": "Eine Beschreibung aller Module mit Inhalten, Lernzielen, Leistungspunkten und Prüfungsformen."
+ },
+ {
+  "domain": "studienalltag",
+  "front": "Was ist der Prüfungsausschuss?",
+  "back": "Das Gremium, das über prüfungsrechtliche Anträge wie Anerkennung oder Fristverlängerung entscheidet."
+ },
+ {
+  "domain": "studienalltag",
+  "front": "Was ist ein Semesterapparat?",
+  "back": "Eine Zusammenstellung von Literatur zu einer Lehrveranstaltung in der Bibliothek."
+ },
+ {
+  "domain": "studienalltag",
+  "front": "Was bedeutet Beurlaubung?",
+  "back": "Eine zeitweise Unterbrechung des Studiums bei bestehender Einschreibung, etwa wegen Krankheit oder Kinderbetreuung."
+ },
+ {
+  "domain": "studienalltag",
+  "front": "Was ist die Fachschaft?",
+  "back": "Die studentische Vertretung eines Fachs, die zum Beispiel Erstsemestertage organisiert."
+ },
+ {
+  "domain": "studienalltag",
+  "front": "Was ist ein Transcript of Records?",
+  "back": "Eine Übersicht über erbrachte Kurse, Leistungspunkte und Noten, zum Beispiel für die Anerkennung im Ausland."
+ }
+]
